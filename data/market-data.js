@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-11-28T18:51:21.870Z",
+  "publishedAt": "2026-11-28T21:45:02.861Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17740.8
       }
     ],
-    "fetchedAt": "2026-11-28T18:51:21.870Z"
+    "fetchedAt": "2026-11-28T21:45:02.861Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,17 +108,17 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Technology had the highest average return (1.53%) and Banking & financial services the lowest (-1.45%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-28T18:51:37.866Z",
+      "fetchedAt": "2026-11-28T21:45:16.951Z",
       "rows": [
         {
           "category": "Large cap",
-          "eligible": 32,
-          "count": 32,
+          "eligible": 33,
+          "count": 33,
           "coverage": 100,
-          "change": -0.7601103840088221,
-          "median": -0.7874575876758383,
+          "change": -0.7531092197838445,
+          "median": -0.7583417593528985,
           "up": 0,
-          "down": 32
+          "down": 33
         },
         {
           "category": "Large & mid cap",
@@ -132,12 +132,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Mid cap",
-          "eligible": 27,
-          "count": 27,
+          "eligible": 28,
+          "count": 28,
           "coverage": 100,
-          "change": -0.17882280532585565,
-          "median": -0.1782098015390865,
-          "up": 11,
+          "change": -0.14459908828560342,
+          "median": -0.13323781873424423,
+          "up": 12,
           "down": 16
         },
         {
@@ -152,13 +152,13 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 39,
-          "count": 39,
+          "eligible": 40,
+          "count": 40,
           "coverage": 100,
-          "change": -0.4945865831149328,
-          "median": -0.5814647580997812,
+          "change": -0.4823193312552639,
+          "median": -0.5806482417654857,
           "up": 6,
-          "down": 32
+          "down": 33
         },
         {
           "category": "Multi cap",
@@ -192,13 +192,13 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Banking & financial services",
-          "eligible": 22,
-          "count": 22,
+          "eligible": 23,
+          "count": 23,
           "coverage": 100,
-          "change": -1.449272132616179,
-          "median": -1.4799958947889436,
+          "change": -1.4483504678009955,
+          "median": -1.4751478204669155,
           "up": 0,
-          "down": 22
+          "down": 23
         },
         {
           "category": "Technology",
@@ -212,13 +212,13 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Infrastructure",
-          "eligible": 14,
-          "count": 14,
+          "eligible": 15,
+          "count": 15,
           "coverage": 100,
-          "change": -1.1419277629635054,
-          "median": -0.9502709172662938,
+          "change": -1.1038696212416006,
+          "median": -0.93449967996585,
           "up": 0,
-          "down": 13
+          "down": 14
         },
         {
           "category": "Consumption",
@@ -232,12 +232,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "ELSS",
-          "eligible": 41,
-          "count": 41,
+          "eligible": 42,
+          "count": 42,
           "coverage": 100,
-          "change": -0.3756708277869266,
-          "median": -0.44318086796555356,
-          "up": 11,
+          "change": -0.3593651700899483,
+          "median": -0.42305521375299304,
+          "up": 12,
           "down": 30
         },
         {
@@ -286,19 +286,19 @@ window.MFD_PUBLIC_DATA = {
       "period": "monthly",
       "start": "2026-10-27",
       "end": "2026-11-27",
-      "summary": "Banking & financial services had the highest average return (13.86%) and Liquid the lowest (0.55%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Banking & financial services had the highest average return (13.85%) and Liquid the lowest (0.55%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-28T18:51:37.887Z",
+      "fetchedAt": "2026-11-28T21:45:16.967Z",
       "rows": [
         {
           "category": "Large cap",
-          "eligible": 32,
-          "count": 32,
+          "eligible": 33,
+          "count": 33,
           "coverage": 100,
-          "change": 11.13896207569898,
-          "median": 11.506276388405245,
-          "up": 32,
+          "change": 11.143100084517526,
+          "median": 11.477038849854338,
+          "up": 33,
           "down": 0
         },
         {
@@ -313,12 +313,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Mid cap",
-          "eligible": 27,
-          "count": 27,
+          "eligible": 28,
+          "count": 28,
           "coverage": 100,
-          "change": 7.798411704252579,
-          "median": 7.370536233926139,
-          "up": 27,
+          "change": 7.766978803612386,
+          "median": 7.335827035787624,
+          "up": 28,
           "down": 0
         },
         {
@@ -333,12 +333,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 39,
-          "count": 39,
+          "eligible": 40,
+          "count": 40,
           "coverage": 100,
-          "change": 9.128037783194236,
-          "median": 9.527430108784651,
-          "up": 39,
+          "change": 9.167035458411664,
+          "median": 9.544375073840294,
+          "up": 40,
           "down": 0
         },
         {
@@ -373,12 +373,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Banking & financial services",
-          "eligible": 22,
-          "count": 22,
+          "eligible": 23,
+          "count": 23,
           "coverage": 100,
-          "change": 13.855583134434738,
-          "median": 14.181298416004717,
-          "up": 22,
+          "change": 13.85479647396734,
+          "median": 14.060667206583787,
+          "up": 23,
           "down": 0
         },
         {
@@ -393,12 +393,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Infrastructure",
-          "eligible": 14,
-          "count": 14,
+          "eligible": 15,
+          "count": 15,
           "coverage": 100,
-          "change": 5.588627861317565,
-          "median": 5.756699440700219,
-          "up": 14,
+          "change": 5.686888931982597,
+          "median": 5.922043891254503,
+          "up": 15,
           "down": 0
         },
         {
@@ -413,12 +413,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "ELSS",
-          "eligible": 41,
-          "count": 41,
+          "eligible": 42,
+          "count": 42,
           "coverage": 100,
-          "change": 8.855840381991799,
-          "median": 9.591310751104576,
-          "up": 41,
+          "change": 8.911244664893525,
+          "median": 9.685311709784095,
+          "up": 42,
           "down": 0
         },
         {
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-11",
-      "checkedAt": "2026-11-28T18:51:46.089Z",
+      "checkedAt": "2026-11-28T21:45:22.069Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1277,11 +1277,6 @@ window.MFD_PUBLIC_DATA = {
       "total": 74,
       "pending": [
         {
-          "code": "101209",
-          "name": "Taurus Large Cap Fund - Regular Plan - Growth",
-          "lastDate": null
-        },
-        {
           "code": "102823",
           "name": "SBI HEALTHCARE OPPORTUNITIES FUND - REGULAR PLAN -GROWTH",
           "lastDate": null
@@ -1307,18 +1302,8 @@ window.MFD_PUBLIC_DATA = {
           "lastDate": null
         },
         {
-          "code": "112948",
-          "name": "Taurus Nifty 50 Index Fund - Regular Plan - Growth",
-          "lastDate": null
-        },
-        {
           "code": "152974",
           "name": "Mirae Asset Nifty 50 Index Fund - Regular Plan - Growth",
-          "lastDate": null
-        },
-        {
-          "code": "154302",
-          "name": "Choice Nifty 50 Index Fund - Regular Plan Growth",
           "lastDate": null
         }
       ]
@@ -1331,7 +1316,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-11-28T18:51:21.870Z",
+    "checkedAt": "2026-11-28T21:45:02.861Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
@@ -1339,7 +1324,7 @@ window.MFD_PUBLIC_DATA = {
       "index": "pending"
     },
     "warnings": [
-      "Index awaiting 9 NAV(s) for 2026-11-27 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+      "Index awaiting 6 NAV(s) for 2026-11-27 after primary and MFapi checks; automatic catch-up checks remain scheduled."
     ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
