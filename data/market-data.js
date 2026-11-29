@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-11-29T13:26:18.686Z",
+  "publishedAt": "2026-11-29T19:09:31.279Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17740.8
       }
     ],
-    "fetchedAt": "2026-11-29T13:26:18.686Z"
+    "fetchedAt": "2026-11-29T19:09:31.279Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,14 +108,14 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Technology had the highest average return (1.59%) and Banking & financial services the lowest (-1.45%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-29T13:26:33.717Z",
+      "fetchedAt": "2026-11-29T19:09:43.758Z",
       "rows": [
         {
           "category": "Large cap",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": -0.7692587099342236,
+          "change": -0.7692360526005662,
           "median": -0.8165734159987781,
           "up": 0,
           "down": 37
@@ -125,7 +125,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 38,
           "count": 38,
           "coverage": 100,
-          "change": -0.49039496635748775,
+          "change": -0.4903785789056876,
           "median": -0.4850670924640421,
           "up": 6,
           "down": 31
@@ -135,7 +135,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 33,
           "count": 33,
           "coverage": 100,
-          "change": -0.15145457009604743,
+          "change": -0.15137765689951183,
           "median": -0.18808312718311404,
           "up": 13,
           "down": 20
@@ -175,7 +175,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 38,
           "count": 38,
           "coverage": 100,
-          "change": 0.11466311460797889,
+          "change": 0.1161570566729059,
           "median": 0.11067372394885089,
           "up": 38,
           "down": 0
@@ -289,14 +289,14 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Banking & financial services had the highest average return (13.95%) and Liquid the lowest (0.55%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-29T13:26:33.740Z",
+      "fetchedAt": "2026-11-29T19:09:43.782Z",
       "rows": [
         {
           "category": "Large cap",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": 11.179998987043462,
+          "change": 11.18002469572909,
           "median": 11.477038849854338,
           "up": 37,
           "down": 0
@@ -306,7 +306,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 38,
           "count": 37,
           "coverage": 97.36842105263158,
-          "change": 9.287093203597916,
+          "change": 9.287111772748318,
           "median": 9.205020920502083,
           "up": 37,
           "down": 0
@@ -316,7 +316,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 33,
           "count": 33,
           "coverage": 100,
-          "change": 7.715910634562508,
+          "change": 7.715993531649917,
           "median": 7.370536233926139,
           "up": 33,
           "down": 0
@@ -356,7 +356,7 @@ window.MFD_PUBLIC_DATA = {
           "eligible": 38,
           "count": 38,
           "coverage": 100,
-          "change": 0.5717352597219341,
+          "change": 0.5732349485365047,
           "median": 0.5763259974011836,
           "up": 38,
           "down": 0
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-11",
-      "checkedAt": "2026-11-29T13:26:33.757Z",
+      "checkedAt": "2026-11-29T19:09:43.800Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1286,7 +1286,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-11-29T13:26:18.686Z",
+    "checkedAt": "2026-11-29T19:09:31.279Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
