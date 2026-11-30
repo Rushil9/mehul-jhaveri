@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-11-30T10:34:59.843Z",
+  "publishedAt": "2026-11-30T15:30:10.217Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17922.65
       }
     ],
-    "fetchedAt": "2026-11-30T10:34:59.843Z"
+    "fetchedAt": "2026-11-30T15:30:10.217Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Technology had the highest average return (1.59%) and Banking & financial services the lowest (-1.45%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-30T10:35:14.261Z",
+      "fetchedAt": "2026-11-30T15:30:24.260Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Banking & financial services had the highest average return (13.95%) and Liquid the lowest (0.55%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-11-30T10:35:14.285Z",
+      "fetchedAt": "2026-11-30T15:30:24.275Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-11",
-      "checkedAt": "2026-11-30T10:35:14.300Z",
+      "checkedAt": "2026-11-30T15:30:24.287Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1286,7 +1286,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-11-30T10:34:59.843Z",
+    "checkedAt": "2026-11-30T15:30:10.217Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
