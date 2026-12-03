@@ -1,48 +1,38 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-02T23:22:08.988Z",
+  "publishedAt": "2026-12-03T13:16:42.394Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
       {
         "name": "NIFTY 50",
-        "value": 25670,
-        "previousClose": 25893.25,
-        "change": -0.86,
-        "points": -223.25,
-        "asOf": "2026-12-02T10:00:00.000Z",
-        "source": "NSE India · snapshot may be delayed",
-        "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 10,
-        "declines": 39,
-        "unchanged": 1,
-        "high": 25813.85,
-        "low": 25536.8
+        "value": 25648.5,
+        "previousClose": 25670,
+        "change": -0.08375535644721266,
+        "points": -21.5,
+        "asOf": "2026-12-03T10:01:19.000Z",
+        "source": "Yahoo Finance · snapshot may be delayed",
+        "sourceUrl": "https://finance.yahoo.com/quote/%5ENSEI/"
       },
       {
         "name": "SENSEX",
-        "value": 83630.69,
-        "previousClose": 84483.078125,
-        "change": -1.0089453934654435,
-        "points": -852.3881249999977,
-        "asOf": "2026-12-02T10:02:27.000Z",
+        "value": 83367.37,
+        "previousClose": 83630.6875,
+        "change": -0.31485750969104664,
+        "points": -263.31750000000466,
+        "asOf": "2026-12-03T10:02:28.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
       },
       {
         "name": "NIFTY BANK",
-        "value": 63785.55,
-        "previousClose": 64168.05,
-        "change": -0.6,
-        "points": -382.5,
-        "asOf": "2026-12-02T10:00:00.000Z",
-        "source": "NSE India · snapshot may be delayed",
-        "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 2,
-        "declines": 12,
-        "unchanged": 0,
-        "high": 64019.85,
-        "low": 63239.25
+        "value": 63275.7,
+        "previousClose": 63785.55078125,
+        "change": -0.7993201830278407,
+        "points": -509.8507812500029,
+        "asOf": "2026-12-03T10:01:19.000Z",
+        "source": "Yahoo Finance · snapshot may be delayed",
+        "sourceUrl": "https://finance.yahoo.com/quote/%5ENSEBANK/"
       }
     ],
     "segments": [
@@ -61,7 +51,8 @@
         "declines": 72,
         "unchanged": 1,
         "high": 26705.55,
-        "low": 26413.4
+        "low": 26413.4,
+        "refreshWarning": "Latest fetch unavailable or older; retaining this dated observation."
       },
       {
         "segment": "Mid cap",
@@ -78,7 +69,8 @@
         "declines": 122,
         "unchanged": 0,
         "high": 22924.75,
-        "low": 22607.2
+        "low": 22607.2,
+        "refreshWarning": "Latest fetch unavailable or older; retaining this dated observation."
       },
       {
         "segment": "Small cap",
@@ -95,10 +87,11 @@
         "declines": 180,
         "unchanged": 1,
         "high": 18103.4,
-        "low": 17971.05
+        "low": 17971.05,
+        "refreshWarning": "Latest fetch unavailable or older; retaining this dated observation."
       }
     ],
-    "fetchedAt": "2026-12-02T23:22:08.988Z"
+    "fetchedAt": "2026-12-03T13:16:42.394Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +101,7 @@
       "summary": "Small cap had the highest average return (1.76%) and Consumption the lowest (-0.85%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-02T23:22:22.187Z",
+      "fetchedAt": "2026-12-03T13:16:56.257Z",
       "rows": [
         {
           "category": "Large cap",
@@ -122,12 +115,12 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 38,
+          "count": 38,
           "coverage": 100,
-          "change": 0.4902079164183232,
+          "change": 0.4923314965420288,
           "median": 0.41334425400635366,
-          "up": 28,
+          "up": 30,
           "down": 8
         },
         {
@@ -152,12 +145,12 @@
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 0.472962901454963,
-          "median": 0.35940036885826476,
-          "up": 34,
+          "change": 0.47944505875743476,
+          "median": 0.3606055794534213,
+          "up": 35,
           "down": 9
         },
         {
@@ -182,12 +175,12 @@
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 1.1107470934824115,
-          "median": 1.0873285947284872,
-          "up": 16,
+          "change": 1.0695824445429796,
+          "median": 1.0795481029572618,
+          "up": 17,
           "down": 1
         },
         {
@@ -202,12 +195,12 @@
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 0.5738094439471412,
-          "median": 0.8488699808984257,
-          "up": 5,
+          "change": 0.541918579526629,
+          "median": 0.5716506455884174,
+          "up": 11,
           "down": 1
         },
         {
@@ -289,7 +282,7 @@
       "summary": "Banking & financial services had the highest average return (12.61%) and Arbitrage the lowest (0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-02T23:22:22.209Z",
+      "fetchedAt": "2026-12-03T13:16:56.279Z",
       "rows": [
         {
           "category": "Large cap",
@@ -303,12 +296,12 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 35,
-          "coverage": 97.22222222222221,
-          "change": 7.942597323893661,
-          "median": 8.15527215911489,
-          "up": 35,
+          "eligible": 38,
+          "count": 37,
+          "coverage": 97.36842105263158,
+          "change": 7.910655205525902,
+          "median": 7.992619948668467,
+          "up": 37,
           "down": 0
         },
         {
@@ -333,12 +326,12 @@
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 8.11655787591099,
-          "median": 8.589506958587933,
-          "up": 45,
+          "change": 8.102944195637297,
+          "median": 8.57489007158556,
+          "up": 46,
           "down": 0
         },
         {
@@ -363,12 +356,12 @@
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 9.01090461440349,
-          "median": 8.761459955025085,
-          "up": 17,
+          "change": 8.85460214715325,
+          "median": 8.678991422498406,
+          "up": 18,
           "down": 0
         },
         {
@@ -383,13 +376,13 @@
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 2.3937588662288936,
-          "median": 2.732295646273364,
-          "up": 6,
-          "down": 0
+          "change": 1.7549860627255889,
+          "median": 1.6058807045373769,
+          "up": 11,
+          "down": 1
         },
         {
           "category": "Infrastructure",
@@ -468,7 +461,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-02T23:22:24.352Z",
+      "checkedAt": "2026-12-03T13:16:56.296Z",
       "reviewWarning": "",
       "points": [
         {
@@ -515,6 +508,11 @@
           "date": "2026-12-01",
           "level": 1019.2177388686684,
           "nifty": 1025.9362336005747
+        },
+        {
+          "date": "2026-12-02",
+          "level": 1014.0582254800544,
+          "nifty": 1017.0865745667539
         }
       ],
       "book": [
@@ -1405,23 +1403,8 @@
         }
       ]
     },
-    "pendingNavs": {
-      "date": "2026-12-02",
-      "total": 74,
-      "pending": [
-        {
-          "code": "120577",
-          "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
-          "lastDate": null
-        },
-        {
-          "code": "100522",
-          "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        }
-      ]
-    },
-    "brief": "From 2026-11-30 to 2026-12-01, the MFD category-leader model moved -0.29%, versus -0.98% for the Nifty 50 fund basket, a difference of 0.70 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
+    "pendingNavs": null,
+    "brief": "From 2026-12-01 to 2026-12-02, the MFD category-leader model moved -0.51%, versus -0.86% for the Nifty 50 fund basket, a difference of 0.36 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
     "rules": "Top 3 eligible Regular Growth schemes per category by trailing 3-year NAV CAGR at the previous month-end. Equal weight across 17 categories, then equal weight within each category. Overseas, defunct, unclaimed and named closed-series schemes are excluded. Only schemes with paired positive NAVs are ranked; ties use AMFI code. Nifty comparison: all eligible plain Nifty 50 Regular Growth index funds, equally weighted. Reviews run monthly on the next successful scheduled GitHub refresh; implementation uses available NAVs after the ranking date. No real transactions. Category assignments use the provider’s current scheme master rather than historical point-in-time classifications. Unadjusted NAVs can be affected by mergers or unit splits; rankings are research signals, not recommendations. Fees are reflected in NAV; investor taxes, exit loads and transaction costs are excluded.",
     "source": "AMFI NAV history and scheme master via Tigzig; MFapi fallback for missing constituent NAVs, with matching-date and anchor checks",
     "navFallback": [],
@@ -1429,15 +1412,15 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-02T23:22:08.988Z",
+    "checkedAt": "2026-12-03T13:16:42.394Z",
     "status": {
-      "market": "ok",
+      "market": "partial",
       "weekly": "ok",
       "monthly": "ok",
-      "index": "pending"
+      "index": "ok"
     },
     "warnings": [
-      "Index awaiting 2 NAV(s) for 2026-12-02 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+      "3 market quotes retained or unavailable; see individual timestamps."
     ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
