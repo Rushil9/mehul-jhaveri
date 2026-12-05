@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-04T22:01:32.426Z",
+  "publishedAt": "2026-12-05T00:10:52.054Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -90,7 +90,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17885.7
       }
     ],
-    "fetchedAt": "2026-12-04T22:01:32.426Z"
+    "fetchedAt": "2026-12-05T00:10:52.054Z"
   },
   "snapshots": {
     "weekly": {
@@ -100,7 +100,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (2.32%) and Arbitrage the lowest (-0.12%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-04T22:01:46.290Z",
+      "fetchedAt": "2026-12-05T00:11:06.577Z",
       "rows": [
         {
           "category": "Large cap",
@@ -281,7 +281,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Banking & financial services had the highest average return (9.95%) and Corporate bond the lowest (0.29%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-04T22:01:46.305Z",
+      "fetchedAt": "2026-12-05T00:11:06.604Z",
       "rows": [
         {
           "category": "Large cap",
@@ -460,7 +460,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-04T22:02:08.139Z",
+      "checkedAt": "2026-12-05T00:11:28.913Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1451,7 +1451,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-04T22:01:32.426Z",
+    "checkedAt": "2026-12-05T00:10:52.054Z",
     "status": {
       "market": "partial",
       "weekly": "ok",
