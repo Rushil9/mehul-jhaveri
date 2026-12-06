@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-05T23:27:42.796Z",
+  "publishedAt": "2026-12-06T09:28:10.711Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17885.7
       }
     ],
-    "fetchedAt": "2026-12-05T23:27:42.796Z"
+    "fetchedAt": "2026-12-06T09:28:10.711Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Healthcare had the highest average return (2.30%) and Arbitrage the lowest (-0.11%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-05T23:27:57.714Z",
+      "fetchedAt": "2026-12-06T09:28:27.540Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Banking & financial services had the highest average return (9.96%) and Corporate bond the lowest (0.29%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-05T23:27:57.745Z",
+      "fetchedAt": "2026-12-06T09:28:27.563Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-05T23:27:57.769Z",
+      "checkedAt": "2026-12-06T09:28:27.581Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1429,7 +1429,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-05T23:27:42.796Z",
+    "checkedAt": "2026-12-06T09:28:10.711Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
