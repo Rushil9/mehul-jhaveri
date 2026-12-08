@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-08T20:29:22.368Z",
+  "publishedAt": "2026-12-08T22:18:58.008Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 18156.35
       }
     ],
-    "fetchedAt": "2026-12-08T20:29:22.368Z"
+    "fetchedAt": "2026-12-08T22:18:58.008Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (2.13%) and Infrastructure the lowest (-0.78%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-08T20:29:37.810Z",
+      "fetchedAt": "2026-12-08T22:19:17.846Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (7.89%) and Corporate bond the lowest (0.18%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-08T20:29:37.828Z",
+      "fetchedAt": "2026-12-08T22:19:17.894Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-08T20:29:40.481Z",
+      "checkedAt": "2026-12-08T22:19:21.056Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1449,7 +1449,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-08T20:29:22.368Z",
+    "checkedAt": "2026-12-08T22:18:58.008Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
