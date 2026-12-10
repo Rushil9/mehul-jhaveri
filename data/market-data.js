@@ -1,48 +1,48 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-10T01:26:01.527Z",
+  "publishedAt": "2026-12-10T07:07:07.791Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
       {
         "name": "NIFTY 50",
-        "value": 25963.35,
-        "previousClose": 25935.35,
-        "change": 0.11,
-        "points": 28,
-        "asOf": "2026-12-09T10:10:00.000Z",
+        "value": 25843.35,
+        "previousClose": 25963.35,
+        "change": -0.46,
+        "points": -120,
+        "asOf": "2026-12-10T07:06:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 20,
-        "declines": 30,
+        "advances": 18,
+        "declines": 32,
         "unchanged": 0,
-        "high": 26041.85,
-        "low": 25840.2
+        "high": 26008.25,
+        "low": 25832.35
       },
       {
         "name": "SENSEX",
-        "value": 84492.79,
-        "previousClose": 84406.9375,
-        "change": 0.10171261100426765,
-        "points": 85.8524999999936,
-        "asOf": "2026-12-09T10:12:27.000Z",
+        "value": 84337.76,
+        "previousClose": 84512.453125,
+        "change": -0.20670696274975864,
+        "points": -174.69312500000524,
+        "asOf": "2026-12-10T06:52:06.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
       },
       {
         "name": "NIFTY BANK",
-        "value": 64295.95,
-        "previousClose": 64155.65,
-        "change": 0.22,
-        "points": 140.29999999999563,
-        "asOf": "2026-12-09T10:10:00.000Z",
+        "value": 64234.1,
+        "previousClose": 64295.95,
+        "change": -0.1,
+        "points": -61.849999999998545,
+        "asOf": "2026-12-10T07:06:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 6,
-        "declines": 8,
+        "advances": 9,
+        "declines": 5,
         "unchanged": 0,
-        "high": 64570.75,
-        "low": 63985.8
+        "high": 64492.4,
+        "low": 64001.4
       }
     ],
     "segments": [
@@ -50,65 +50,65 @@ window.MFD_PUBLIC_DATA = {
         "segment": "Large cap",
         "name": "NIFTY 100",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-100",
-        "value": 26831.7,
-        "previousClose": 26813.95,
-        "change": 0.07,
-        "points": 17.75,
-        "asOf": "2026-12-09T10:10:00.000Z",
+        "value": 26734.05,
+        "previousClose": 26831.7,
+        "change": -0.36,
+        "points": -97.65000000000146,
+        "asOf": "2026-12-10T07:06:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 43,
-        "declines": 57,
+        "advances": 39,
+        "declines": 61,
         "unchanged": 0,
-        "high": 26908.95,
-        "low": 26717.8
+        "high": 26904.1,
+        "low": 26718.7
       },
       {
         "segment": "Mid cap",
         "name": "NIFTY MIDCAP 150",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-midcap-150",
-        "value": 22965.2,
-        "previousClose": 22980.35,
-        "change": -0.08,
-        "points": -15.149999999997817,
-        "asOf": "2026-12-09T10:10:00.000Z",
+        "value": 22851.75,
+        "previousClose": 22965.2,
+        "change": -0.49,
+        "points": -113.45000000000073,
+        "asOf": "2026-12-10T07:06:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 62,
-        "declines": 85,
-        "unchanged": 3,
-        "high": 23033.1,
-        "low": 22897.15
+        "advances": 48,
+        "declines": 102,
+        "unchanged": 0,
+        "high": 22997.7,
+        "low": 22851.4
       },
       {
         "segment": "Small cap",
         "name": "NIFTY SMALLCAP 250",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/niftysmallcap250",
-        "value": 18253.1,
-        "previousClose": 18167.9,
-        "change": 0.49,
-        "points": 85.19999999999709,
-        "asOf": "2026-12-09T10:10:00.000Z",
+        "value": 18187.35,
+        "previousClose": 18253.1,
+        "change": -0.36,
+        "points": -65.75,
+        "asOf": "2026-12-10T07:06:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 125,
-        "declines": 125,
-        "unchanged": 0,
-        "high": 18309.45,
-        "low": 18194.75
+        "advances": 98,
+        "declines": 150,
+        "unchanged": 2,
+        "high": 18306.45,
+        "low": 18182.8
       }
     ],
-    "fetchedAt": "2026-12-10T01:26:01.527Z"
+    "fetchedAt": "2026-12-10T07:07:07.791Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
       "start": "2026-12-02",
       "end": "2026-12-09",
-      "summary": "Technology had the highest average return (4.56%) and Infrastructure the lowest (-0.27%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Technology had the highest average return (4.20%) and Infrastructure the lowest (-0.27%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-10T01:26:15.166Z",
+      "fetchedAt": "2026-12-10T07:07:20.699Z",
       "rows": [
         {
           "category": "Large cap",
@@ -122,12 +122,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 38,
+          "count": 38,
           "coverage": 100,
-          "change": 1.144771197809593,
+          "change": 1.1325800753475763,
           "median": 1.1636437502466457,
-          "up": 35,
+          "up": 37,
           "down": 1
         },
         {
@@ -152,12 +152,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 44,
-          "count": 44,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 1.0998402449227473,
-          "median": 1.048467671509734,
-          "up": 42,
+          "change": 1.086363128120647,
+          "median": 1.0290609446928167,
+          "up": 44,
           "down": 2
         },
         {
@@ -182,12 +182,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 2.49156223172715,
-          "median": 2.243928194297773,
-          "up": 17,
+          "change": 2.4800426925376304,
+          "median": 2.2640693603067863,
+          "up": 18,
           "down": 0
         },
         {
@@ -202,12 +202,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 4.555432854223933,
-          "median": 4.793373997995543,
-          "up": 6,
+          "change": 4.1956382209111736,
+          "median": 4.1787038508042995,
+          "up": 12,
           "down": 0
         },
         {
@@ -286,10 +286,10 @@ window.MFD_PUBLIC_DATA = {
       "period": "monthly",
       "start": "2026-11-09",
       "end": "2026-12-09",
-      "summary": "Healthcare had the highest average return (5.48%) and Corporate bond the lowest (0.09%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (5.38%) and Corporate bond the lowest (0.09%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-10T01:26:15.188Z",
+      "fetchedAt": "2026-12-10T07:07:20.720Z",
       "rows": [
         {
           "category": "Large cap",
@@ -303,12 +303,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 38,
+          "count": 38,
           "coverage": 100,
-          "change": 3.438733987990655,
+          "change": 3.406156868794072,
           "median": 3.5319210089257647,
-          "up": 35,
+          "up": 37,
           "down": 1
         },
         {
@@ -333,12 +333,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 44,
-          "count": 44,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 3.518252141420308,
-          "median": 3.446330862057967,
-          "up": 43,
+          "change": 3.483777324867742,
+          "median": 3.371433085666087,
+          "up": 45,
           "down": 1
         },
         {
@@ -363,12 +363,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 5.482117322663019,
-          "median": 5.360031120119557,
-          "up": 17,
+          "change": 5.377888862105449,
+          "median": 5.27576722084876,
+          "up": 18,
           "down": 0
         },
         {
@@ -383,12 +383,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 5.369111266195348,
-          "median": 5.09495853773937,
-          "up": 6,
+          "change": 4.521770745802027,
+          "median": 4.385801376872445,
+          "up": 12,
           "down": 0
         },
         {
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-10T01:26:17.554Z",
+      "checkedAt": "2026-12-10T07:07:20.735Z",
       "reviewWarning": "",
       "points": [
         {
@@ -540,6 +540,11 @@ window.MFD_PUBLIC_DATA = {
           "date": "2026-12-08",
           "level": 1024.372148807857,
           "nifty": 1027.482072721757
+        },
+        {
+          "date": "2026-12-09",
+          "level": 1026.833691684509,
+          "nifty": 1028.5714623085873
         }
       ],
       "book": [
@@ -1430,23 +1435,8 @@ window.MFD_PUBLIC_DATA = {
         }
       ]
     },
-    "pendingNavs": {
-      "date": "2026-12-09",
-      "total": 74,
-      "pending": [
-        {
-          "code": "120577",
-          "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
-          "lastDate": null
-        },
-        {
-          "code": "100522",
-          "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        }
-      ]
-    },
-    "brief": "From 2026-12-07 to 2026-12-08, the MFD category-leader model moved +0.24%, versus +0.05% for the Nifty 50 fund basket, a difference of 0.19 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
+    "pendingNavs": null,
+    "brief": "From 2026-12-08 to 2026-12-09, the MFD category-leader model moved +0.24%, versus +0.11% for the Nifty 50 fund basket, a difference of 0.13 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
     "rules": "Top 3 eligible Regular Growth schemes per category by trailing 3-year NAV CAGR at the previous month-end. Equal weight across 17 categories, then equal weight within each category. Overseas, defunct, unclaimed and named closed-series schemes are excluded. Only schemes with paired positive NAVs are ranked; ties use AMFI code. Nifty comparison: all eligible plain Nifty 50 Regular Growth index funds, equally weighted. Reviews run monthly on the next successful scheduled GitHub refresh; implementation uses available NAVs after the ranking date. No real transactions. Category assignments use the provider’s current scheme master rather than historical point-in-time classifications. Unadjusted NAVs can be affected by mergers or unit splits; rankings are research signals, not recommendations. Fees are reflected in NAV; investor taxes, exit loads and transaction costs are excluded.",
     "source": "AMFI NAV history and scheme master via Tigzig; MFapi fallback for missing constituent NAVs, with matching-date and anchor checks",
     "navFallback": [],
@@ -1454,16 +1444,14 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-10T01:26:01.527Z",
+    "checkedAt": "2026-12-10T07:07:07.791Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
       "monthly": "ok",
-      "index": "pending"
+      "index": "ok"
     },
-    "warnings": [
-      "Index awaiting 2 NAV(s) for 2026-12-09 after primary and MFapi checks; automatic catch-up checks remain scheduled."
-    ],
+    "warnings": [],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
   }
