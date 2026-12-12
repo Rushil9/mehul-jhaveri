@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-12T01:33:04.018Z",
+  "publishedAt": "2026-12-12T04:06:39.903Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -21,10 +21,10 @@
       },
       {
         "name": "SENSEX",
-        "value": 84623.56,
+        "value": 84605.19,
         "previousClose": 83839.7734375,
-        "change": 0.9348624529433858,
-        "points": 783.7865624999977,
+        "change": 0.9129516112905467,
+        "points": 765.4165625000023,
         "asOf": "2026-12-11T10:12:25.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
@@ -98,7 +98,7 @@
         "low": 17984.2
       }
     ],
-    "fetchedAt": "2026-12-12T01:33:04.018Z"
+    "fetchedAt": "2026-12-12T04:06:39.903Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Technology had the highest average return (2.06%) and Infrastructure the lowest (-0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T01:33:16.689Z",
+      "fetchedAt": "2026-12-12T04:06:51.273Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (5.28%) and Infrastructure the lowest (-1.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T01:33:16.716Z",
+      "fetchedAt": "2026-12-12T04:06:51.290Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-12T01:33:37.419Z",
+      "checkedAt": "2026-12-12T04:07:10.847Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1469,7 +1469,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-12T01:33:04.018Z",
+    "checkedAt": "2026-12-12T04:06:39.903Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
