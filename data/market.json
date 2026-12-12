@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-12T16:04:22.959Z",
+  "publishedAt": "2026-12-12T19:41:31.170Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17984.2
       }
     ],
-    "fetchedAt": "2026-12-12T16:04:22.959Z"
+    "fetchedAt": "2026-12-12T19:41:31.170Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Technology had the highest average return (2.07%) and Infrastructure the lowest (-0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T16:04:37.683Z",
+      "fetchedAt": "2026-12-12T19:41:42.595Z",
       "rows": [
         {
           "category": "Large cap",
@@ -172,9 +172,9 @@
         },
         {
           "category": "Arbitrage",
-          "eligible": 38,
+          "eligible": 39,
           "count": 38,
-          "coverage": 100,
+          "coverage": 97.43589743589743,
           "change": 0.13080414336893326,
           "median": 0.1300966167247064,
           "up": 38,
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (5.16%) and Infrastructure the lowest (-1.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T16:04:37.714Z",
+      "fetchedAt": "2026-12-12T19:41:42.607Z",
       "rows": [
         {
           "category": "Large cap",
@@ -353,9 +353,9 @@
         },
         {
           "category": "Arbitrage",
-          "eligible": 38,
+          "eligible": 39,
           "count": 38,
-          "coverage": 100,
+          "coverage": 97.43589743589743,
           "change": 0.21222643781678416,
           "median": 0.2139990658858948,
           "up": 37,
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-12T16:04:37.737Z",
+      "checkedAt": "2026-12-12T19:41:42.617Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1454,7 +1454,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-12T16:04:22.959Z",
+    "checkedAt": "2026-12-12T19:41:31.170Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
