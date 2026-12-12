@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-12T04:06:39.903Z",
+  "publishedAt": "2026-12-12T08:56:52.880Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,17 +98,17 @@ window.MFD_PUBLIC_DATA = {
         "low": 17984.2
       }
     ],
-    "fetchedAt": "2026-12-12T04:06:39.903Z"
+    "fetchedAt": "2026-12-12T08:56:52.880Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
       "start": "2026-12-04",
       "end": "2026-12-11",
-      "summary": "Technology had the highest average return (2.06%) and Infrastructure the lowest (-0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Technology had the highest average return (2.04%) and Infrastructure the lowest (-0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T04:06:51.273Z",
+      "fetchedAt": "2026-12-12T08:57:08.285Z",
       "rows": [
         {
           "category": "Large cap",
@@ -152,12 +152,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 0.7942798289780053,
-          "median": 0.7825406486392517,
-          "up": 43,
+          "change": 0.7971964412221026,
+          "median": 0.7983331282950923,
+          "up": 44,
           "down": 2
         },
         {
@@ -182,12 +182,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 1.0919019856816576,
-          "median": 1.0407074725923948,
-          "up": 16,
+          "change": 1.0952096142062273,
+          "median": 1.0491091215117265,
+          "up": 17,
           "down": 1
         },
         {
@@ -202,12 +202,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 10,
+          "count": 10,
           "coverage": 100,
-          "change": 2.061600099275744,
-          "median": 2.109014689494304,
-          "up": 6,
+          "change": 2.0381684704090275,
+          "median": 1.9995977037999824,
+          "up": 10,
           "down": 0
         },
         {
@@ -262,12 +262,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Liquid",
-          "eligible": 51,
-          "count": 51,
+          "eligible": 53,
+          "count": 53,
           "coverage": 100,
-          "change": 0.1305252774380506,
-          "median": 0.13468896357413662,
-          "up": 50,
+          "change": 0.13086815919568653,
+          "median": 0.13497561845132733,
+          "up": 52,
           "down": 0
         },
         {
@@ -286,10 +286,10 @@ window.MFD_PUBLIC_DATA = {
       "period": "monthly",
       "start": "2026-11-11",
       "end": "2026-12-11",
-      "summary": "Healthcare had the highest average return (5.28%) and Infrastructure the lowest (-1.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (5.16%) and Infrastructure the lowest (-1.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-12T04:06:51.290Z",
+      "fetchedAt": "2026-12-12T08:57:08.304Z",
       "rows": [
         {
           "category": "Large cap",
@@ -333,12 +333,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 2.3732928225851153,
-          "median": 2.48095875350105,
-          "up": 44,
+          "change": 2.3752533463655423,
+          "median": 2.472217834992896,
+          "up": 45,
           "down": 1
         },
         {
@@ -363,12 +363,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 5.281359407809279,
-          "median": 5.3793557953703,
-          "up": 17,
+          "change": 5.158461991673263,
+          "median": 5.159994401348211,
+          "up": 18,
           "down": 0
         },
         {
@@ -383,12 +383,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 10,
+          "count": 10,
           "coverage": 100,
-          "change": 3.7294637556431547,
-          "median": 3.4192582546725525,
-          "up": 6,
+          "change": 3.12221082683914,
+          "median": 2.862053930058761,
+          "up": 10,
           "down": 0
         },
         {
@@ -443,12 +443,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Liquid",
-          "eligible": 51,
-          "count": 51,
+          "eligible": 53,
+          "count": 53,
           "coverage": 100,
-          "change": 0.48963698318775833,
-          "median": 0.5079952328625792,
-          "up": 50,
+          "change": 0.4904569909007649,
+          "median": 0.5080007160477296,
+          "up": 52,
           "down": 0
         },
         {
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-12T04:07:10.847Z",
+      "checkedAt": "2026-12-12T08:57:10.525Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1448,16 +1448,6 @@ window.MFD_PUBLIC_DATA = {
           "code": "120577",
           "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
           "lastDate": null
-        },
-        {
-          "code": "100522",
-          "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        },
-        {
-          "code": "109254",
-          "name": "BANK OF INDIA Liquid Fund- Regular Plan- Growth",
-          "lastDate": null
         }
       ]
     },
@@ -1469,7 +1459,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-12T04:06:39.903Z",
+    "checkedAt": "2026-12-12T08:56:52.880Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
@@ -1477,7 +1467,7 @@ window.MFD_PUBLIC_DATA = {
       "index": "pending"
     },
     "warnings": [
-      "Index awaiting 3 NAV(s) for 2026-12-11 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+      "Index awaiting 1 NAV(s) for 2026-12-11 after primary and MFapi checks; automatic catch-up checks remain scheduled."
     ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
