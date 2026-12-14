@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-14T07:11:10.241Z",
+  "publishedAt": "2026-12-14T16:21:21.226Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
       {
         "name": "NIFTY 50",
-        "value": 25884.35,
+        "value": 25931.5,
         "previousClose": 25921.8,
-        "change": -0.14,
-        "points": -37.45000000000073,
-        "asOf": "2026-12-14T07:09:00.000Z",
+        "change": 0.04,
+        "points": 9.700000000000728,
+        "asOf": "2026-12-14T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 25,
-        "declines": 25,
+        "advances": 24,
+        "declines": 26,
         "unchanged": 0,
         "high": 26046.4,
         "low": 25798.1
       },
       {
         "name": "SENSEX",
-        "value": 84170.36,
+        "value": 84350.42,
         "previousClose": 84605.1875,
-        "change": -0.5139489821472276,
-        "points": -434.8274999999994,
-        "asOf": "2026-12-14T06:56:10.000Z",
+        "change": -0.30112515263913675,
+        "points": -254.76750000000175,
+        "asOf": "2026-12-14T10:12:20.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
       },
       {
         "name": "NIFTY BANK",
-        "value": 64165.05,
+        "value": 64391.65,
         "previousClose": 64552.9,
-        "change": -0.6,
-        "points": -387.84999999999854,
-        "asOf": "2026-12-14T07:09:00.000Z",
+        "change": -0.25,
+        "points": -161.25,
+        "asOf": "2026-12-14T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 5,
-        "declines": 9,
+        "advances": 6,
+        "declines": 8,
         "unchanged": 0,
         "high": 64682.6,
         "low": 63899.45
@@ -50,11 +50,11 @@
         "segment": "Large cap",
         "name": "NIFTY 100",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-100",
-        "value": 26737.35,
+        "value": 26784.45,
         "previousClose": 26792.05,
-        "change": -0.2,
-        "points": -54.70000000000073,
-        "asOf": "2026-12-14T07:09:00.000Z",
+        "change": -0.03,
+        "points": -7.599999999998545,
+        "asOf": "2026-12-14T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
         "advances": 42,
@@ -67,38 +67,38 @@
         "segment": "Mid cap",
         "name": "NIFTY MIDCAP 150",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-midcap-150",
-        "value": 22788.3,
+        "value": 22825.1,
         "previousClose": 22816.8,
-        "change": -0.12,
-        "points": -28.5,
-        "asOf": "2026-12-14T07:09:00.000Z",
+        "change": 0.04,
+        "points": 8.299999999999272,
+        "asOf": "2026-12-14T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 68,
-        "declines": 82,
+        "advances": 71,
+        "declines": 79,
         "unchanged": 0,
         "high": 22915.7,
-        "low": 22750.9
+        "low": 22747.45
       },
       {
         "segment": "Small cap",
         "name": "NIFTY SMALLCAP 250",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/niftysmallcap250",
-        "value": 18094.9,
+        "value": 18078.8,
         "previousClose": 18086.95,
-        "change": 0.04,
-        "points": 7.950000000000728,
-        "asOf": "2026-12-14T07:09:00.000Z",
+        "change": -0.05,
+        "points": -8.150000000001455,
+        "asOf": "2026-12-14T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 113,
-        "declines": 137,
-        "unchanged": 0,
+        "advances": 104,
+        "declines": 145,
+        "unchanged": 1,
         "high": 18193.2,
-        "low": 18059.95
+        "low": 18056.05
       }
     ],
-    "fetchedAt": "2026-12-14T07:11:10.241Z"
+    "fetchedAt": "2026-12-14T16:21:21.226Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Technology had the highest average return (2.07%) and Infrastructure the lowest (-0.39%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-14T07:11:25.852Z",
+      "fetchedAt": "2026-12-14T16:21:39.002Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (5.16%) and Infrastructure the lowest (-1.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-14T07:11:25.881Z",
+      "fetchedAt": "2026-12-14T16:21:39.021Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-14T07:11:25.904Z",
+      "checkedAt": "2026-12-14T16:21:39.037Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1454,7 +1454,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-14T07:11:10.241Z",
+    "checkedAt": "2026-12-14T16:21:21.226Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
