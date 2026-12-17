@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-17T10:58:55.619Z",
+  "publishedAt": "2026-12-17T17:11:08.903Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -39,8 +39,8 @@
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
         "advances": 10,
-        "declines": 4,
-        "unchanged": 0,
+        "declines": 3,
+        "unchanged": 1,
         "high": 63702.7,
         "low": 62860.15
       }
@@ -74,9 +74,9 @@
         "asOf": "2026-12-17T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 73,
-        "declines": 77,
-        "unchanged": 0,
+        "advances": 72,
+        "declines": 76,
+        "unchanged": 2,
         "high": 22747.7,
         "low": 22493
       },
@@ -98,7 +98,7 @@
         "low": 17824.85
       }
     ],
-    "fetchedAt": "2026-12-17T10:58:55.619Z"
+    "fetchedAt": "2026-12-17T17:11:08.903Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Healthcare had the highest average return (1.14%) and Technology the lowest (-2.86%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T10:59:07.429Z",
+      "fetchedAt": "2026-12-17T17:11:27.858Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (7.04%) and Infrastructure the lowest (-1.13%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T10:59:07.464Z",
+      "fetchedAt": "2026-12-17T17:11:27.882Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-17T10:59:07.481Z",
+      "checkedAt": "2026-12-17T17:11:27.900Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1469,7 +1469,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-17T10:58:55.619Z",
+    "checkedAt": "2026-12-17T17:11:08.903Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
