@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-17T21:29:39.945Z",
+  "publishedAt": "2026-12-17T23:39:14.447Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17824.85
       }
     ],
-    "fetchedAt": "2026-12-17T21:29:39.945Z"
+    "fetchedAt": "2026-12-17T23:39:14.447Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (2.60%) and Technology the lowest (-1.79%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T21:30:19.872Z",
+      "fetchedAt": "2026-12-17T23:39:29.324Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (8.50%) and Infrastructure the lowest (-0.83%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T21:30:19.895Z",
+      "fetchedAt": "2026-12-17T23:39:29.377Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-17T21:30:24.792Z",
+      "checkedAt": "2026-12-17T23:39:31.954Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1484,7 +1484,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-17T21:29:39.945Z",
+    "checkedAt": "2026-12-17T23:39:14.447Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
