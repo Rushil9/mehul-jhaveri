@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-17T17:11:08.903Z",
+  "publishedAt": "2026-12-17T19:01:57.997Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,175 +98,175 @@
         "low": 17824.85
       }
     ],
-    "fetchedAt": "2026-12-17T17:11:08.903Z"
+    "fetchedAt": "2026-12-17T19:01:57.997Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
-      "start": "2026-12-09",
-      "end": "2026-12-16",
-      "summary": "Healthcare had the highest average return (1.14%) and Technology the lowest (-2.86%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "summary": "Healthcare had the highest average return (2.60%) and Technology the lowest (-1.79%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T17:11:27.858Z",
+      "fetchedAt": "2026-12-17T19:02:10.782Z",
       "rows": [
         {
           "category": "Large cap",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": -0.7833998714181116,
-          "median": -0.7558489719272976,
-          "up": 1,
-          "down": 36
+          "change": 0.0787013116209383,
+          "median": 0.1116694584031297,
+          "up": 25,
+          "down": 12
         },
         {
           "category": "Large & mid cap",
-          "eligible": 38,
-          "count": 38,
+          "eligible": 36,
+          "count": 36,
           "coverage": 100,
-          "change": -0.9358636327901358,
-          "median": -0.8844722250381354,
-          "up": 1,
-          "down": 37
+          "change": 0.12748168468230028,
+          "median": 0.11031644987276046,
+          "up": 25,
+          "down": 10
         },
         {
           "category": "Mid cap",
           "eligible": 33,
           "count": 33,
           "coverage": 100,
-          "change": -1.0766692911990006,
-          "median": -1.051908538115709,
-          "up": 0,
-          "down": 33
+          "change": 0.21430445323280062,
+          "median": 0.1461388335382674,
+          "up": 23,
+          "down": 9
         },
         {
           "category": "Small cap",
           "eligible": 36,
           "count": 36,
           "coverage": 100,
-          "change": -1.17709127795622,
-          "median": -1.2007065013792673,
-          "up": 1,
-          "down": 34
+          "change": 0.19094397619192538,
+          "median": 0.1034386221523409,
+          "up": 21,
+          "down": 15
         },
         {
           "category": "Flexi cap",
-          "eligible": 46,
-          "count": 46,
+          "eligible": 45,
+          "count": 45,
           "coverage": 100,
-          "change": -0.9875232475022202,
-          "median": -0.8700407288132983,
-          "up": 1,
-          "down": 45
+          "change": 0.08785518656103466,
+          "median": 0.06168270416975208,
+          "up": 26,
+          "down": 19
         },
         {
           "category": "Multi cap",
           "eligible": 32,
           "count": 32,
           "coverage": 100,
-          "change": -0.8356873172196703,
-          "median": -0.7298343769212956,
-          "up": 0,
-          "down": 32
+          "change": 0.24953797863023625,
+          "median": 0.3739296738948683,
+          "up": 22,
+          "down": 9
         },
         {
           "category": "Arbitrage",
           "eligible": 39,
-          "count": 38,
-          "coverage": 97.43589743589743,
-          "change": 0.15345834446901693,
-          "median": 0.14436546961316132,
+          "count": 39,
+          "coverage": 100,
+          "change": 0.16218873273050946,
+          "median": 0.16267720195213276,
           "up": 38,
           "down": 0
         },
         {
           "category": "Healthcare",
-          "eligible": 18,
-          "count": 18,
+          "eligible": 17,
+          "count": 17,
           "coverage": 100,
-          "change": 1.1379022575032685,
-          "median": 1.0812129162031003,
+          "change": 2.6001320716931047,
+          "median": 2.4885609486537286,
           "up": 17,
-          "down": 1
+          "down": 0
         },
         {
           "category": "Banking & financial services",
           "eligible": 27,
           "count": 27,
           "coverage": 100,
-          "change": -1.1454252738814217,
-          "median": -1.1397681385958092,
-          "up": 0,
-          "down": 27
+          "change": -0.16885877575487612,
+          "median": -0.15286624203820764,
+          "up": 9,
+          "down": 18
         },
         {
           "category": "Technology",
-          "eligible": 12,
-          "count": 12,
+          "eligible": 6,
+          "count": 6,
           "coverage": 100,
-          "change": -2.8624188613223995,
-          "median": -2.94542558626284,
+          "change": -1.7933412898347119,
+          "median": -1.1937080046994786,
           "up": 0,
-          "down": 12
+          "down": 6
         },
         {
           "category": "Infrastructure",
           "eligible": 18,
           "count": 18,
           "coverage": 100,
-          "change": -0.9821158289054068,
-          "median": -0.9458122368326716,
-          "up": 0,
-          "down": 18
+          "change": 0.0866400741159728,
+          "median": 0.22868171603509513,
+          "up": 13,
+          "down": 5
         },
         {
           "category": "Consumption",
           "eligible": 25,
           "count": 25,
           "coverage": 100,
-          "change": -0.07343724057826954,
-          "median": -0.11130171956051926,
-          "up": 11,
-          "down": 14
+          "change": 0.6536200819104091,
+          "median": 0.6983122560353605,
+          "up": 22,
+          "down": 2
         },
         {
           "category": "ELSS",
           "eligible": 49,
           "count": 49,
           "coverage": 100,
-          "change": -0.9482645985271678,
-          "median": -0.8465687743482109,
-          "up": 1,
-          "down": 48
+          "change": 0.09188205604813494,
+          "median": 0.10979152998513708,
+          "up": 33,
+          "down": 16
         },
         {
           "category": "Balanced advantage",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": -0.5988046897659439,
-          "median": -0.5899442004918654,
-          "up": 3,
-          "down": 34
+          "change": 0.08210955956012785,
+          "median": 0.09054368521261846,
+          "up": 22,
+          "down": 15
         },
         {
           "category": "Aggressive hybrid",
           "eligible": 31,
           "count": 31,
           "coverage": 100,
-          "change": -0.7691365670036591,
-          "median": -0.7220748600058835,
-          "up": 0,
-          "down": 31
+          "change": 0.018604433872037036,
+          "median": 0.09132420091324533,
+          "up": 19,
+          "down": 12
         },
         {
           "category": "Liquid",
           "eligible": 53,
           "count": 53,
           "coverage": 100,
-          "change": 0.1348258607332807,
-          "median": 0.14007691976214431,
+          "change": 0.1441750991713052,
+          "median": 0.14918149225529032,
           "up": 52,
           "down": 0
         },
@@ -275,8 +275,8 @@
           "eligible": 22,
           "count": 22,
           "coverage": 100,
-          "change": 0.06377694065367488,
-          "median": 0.05874857881936757,
+          "change": 0.10971223022777189,
+          "median": 0.11025368155854753,
           "up": 21,
           "down": 1
         }
@@ -284,61 +284,61 @@
     },
     "monthly": {
       "period": "monthly",
-      "start": "2026-11-16",
-      "end": "2026-12-16",
-      "summary": "Healthcare had the highest average return (7.04%) and Infrastructure the lowest (-1.13%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "start": "2026-11-17",
+      "end": "2026-12-17",
+      "summary": "Healthcare had the highest average return (8.50%) and Infrastructure the lowest (-0.83%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-17T17:11:27.882Z",
+      "fetchedAt": "2026-12-17T19:02:10.799Z",
       "rows": [
         {
           "category": "Large cap",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": 1.6552603164504611,
-          "median": 1.7778143672358748,
-          "up": 35,
-          "down": 2
+          "change": 1.422284425898804,
+          "median": 1.4935723678913604,
+          "up": 34,
+          "down": 3
         },
         {
           "category": "Large & mid cap",
-          "eligible": 38,
-          "count": 38,
+          "eligible": 36,
+          "count": 36,
           "coverage": 100,
-          "change": 1.3718683813039974,
-          "median": 1.587861778495958,
-          "up": 31,
-          "down": 7
+          "change": 1.4301456119404095,
+          "median": 1.4030231175047425,
+          "up": 30,
+          "down": 6
         },
         {
           "category": "Mid cap",
           "eligible": 33,
           "count": 33,
           "coverage": 100,
-          "change": 0.9260322079395537,
-          "median": 0.9908190164530595,
-          "up": 26,
-          "down": 7
+          "change": 1.3399686591454205,
+          "median": 1.2295534865441438,
+          "up": 29,
+          "down": 4
         },
         {
           "category": "Small cap",
           "eligible": 36,
           "count": 36,
           "coverage": 100,
-          "change": 0.7796193992580116,
-          "median": 0.6241558329211805,
-          "up": 28,
-          "down": 8
+          "change": 1.5013992794163034,
+          "median": 1.2805690289015792,
+          "up": 29,
+          "down": 7
         },
         {
           "category": "Flexi cap",
-          "eligible": 46,
-          "count": 46,
+          "eligible": 45,
+          "count": 45,
           "coverage": 100,
-          "change": 1.4988859238569316,
-          "median": 1.6073455507189305,
-          "up": 41,
+          "change": 1.5936123689280086,
+          "median": 1.6688859298712666,
+          "up": 40,
           "down": 5
         },
         {
@@ -346,29 +346,29 @@
           "eligible": 32,
           "count": 32,
           "coverage": 100,
-          "change": 1.4427635943015087,
-          "median": 1.5197894732096318,
-          "up": 28,
-          "down": 4
+          "change": 1.7086795525564462,
+          "median": 1.707997675618933,
+          "up": 29,
+          "down": 3
         },
         {
           "category": "Arbitrage",
           "eligible": 39,
           "count": 38,
           "coverage": 97.43589743589743,
-          "change": 0.34717986506775994,
-          "median": 0.3372671177097941,
+          "change": 0.4521631844472523,
+          "median": 0.4529998427287074,
           "up": 38,
           "down": 0
         },
         {
           "category": "Healthcare",
-          "eligible": 18,
-          "count": 18,
+          "eligible": 17,
+          "count": 17,
           "coverage": 100,
-          "change": 7.039777584218251,
-          "median": 7.464911989623779,
-          "up": 18,
+          "change": 8.496595588045384,
+          "median": 8.642322624205256,
+          "up": 17,
           "down": 0
         },
         {
@@ -376,38 +376,38 @@
           "eligible": 27,
           "count": 27,
           "coverage": 100,
-          "change": 0.20213502779731837,
-          "median": 0.17945266935845972,
-          "up": 18,
-          "down": 9
+          "change": -0.2531325349334497,
+          "median": -0.2608640325761913,
+          "up": 9,
+          "down": 17
         },
         {
           "category": "Technology",
-          "eligible": 12,
-          "count": 12,
+          "eligible": 6,
+          "count": 6,
           "coverage": 100,
-          "change": 1.1632571345991456,
-          "median": 1.0390050465011957,
-          "up": 11,
-          "down": 1
+          "change": 1.780926029038891,
+          "median": 1.5520624411358486,
+          "up": 6,
+          "down": 0
         },
         {
           "category": "Infrastructure",
           "eligible": 18,
           "count": 18,
           "coverage": 100,
-          "change": -1.1286745832226002,
-          "median": -1.0306179402929772,
-          "up": 3,
-          "down": 15
+          "change": -0.8343039178353169,
+          "median": -0.8558493712969795,
+          "up": 6,
+          "down": 12
         },
         {
           "category": "Consumption",
           "eligible": 25,
           "count": 25,
           "coverage": 100,
-          "change": 1.5655941351079214,
-          "median": 1.6560737624205624,
+          "change": 1.7424889041268008,
+          "median": 1.6660733357066526,
           "up": 23,
           "down": 2
         },
@@ -416,38 +416,38 @@
           "eligible": 49,
           "count": 49,
           "coverage": 100,
-          "change": 1.560418321402964,
-          "median": 1.5784114052953102,
-          "up": 46,
-          "down": 3
+          "change": 1.5621429309653618,
+          "median": 1.4875105248385978,
+          "up": 47,
+          "down": 2
         },
         {
           "category": "Balanced advantage",
           "eligible": 37,
           "count": 37,
           "coverage": 100,
-          "change": 0.9711782862425422,
-          "median": 1.1356783919598046,
-          "up": 34,
-          "down": 3
+          "change": 0.9647954068305169,
+          "median": 0.9563298334782422,
+          "up": 33,
+          "down": 4
         },
         {
           "category": "Aggressive hybrid",
           "eligible": 31,
           "count": 31,
           "coverage": 100,
-          "change": 0.9823168836720036,
-          "median": 1.2431362067004015,
-          "up": 28,
-          "down": 3
+          "change": 0.9497988944285312,
+          "median": 1.2096562581999315,
+          "up": 27,
+          "down": 4
         },
         {
           "category": "Liquid",
           "eligible": 53,
           "count": 53,
           "coverage": 100,
-          "change": 0.5057706428856975,
-          "median": 0.5247440839473594,
+          "change": 0.5153153578522439,
+          "median": 0.5344459888185549,
           "up": 52,
           "down": 0
         },
@@ -456,10 +456,10 @@
           "eligible": 22,
           "count": 22,
           "coverage": 100,
-          "change": 0.24306141958820254,
-          "median": 0.2289297231749976,
-          "up": 22,
-          "down": 0
+          "change": 0.18462649897990221,
+          "median": 0.17200909553007904,
+          "up": 20,
+          "down": 2
         }
       ]
     }
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-17T17:11:27.900Z",
+      "checkedAt": "2026-12-17T19:02:12.900Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1460,7 +1460,22 @@
         }
       ]
     },
-    "pendingNavs": null,
+    "pendingNavs": {
+      "date": "2026-12-17",
+      "total": 74,
+      "pending": [
+        {
+          "code": "120577",
+          "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
+          "lastDate": null
+        },
+        {
+          "code": "100522",
+          "name": "Franklin India Technology Fund-Growth",
+          "lastDate": null
+        }
+      ]
+    },
     "brief": "From 2026-12-15 to 2026-12-16, the MFD category-leader model moved -0.49%, versus -0.90% for the Nifty 50 fund basket, a difference of 0.42 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
     "rules": "Top 3 eligible Regular Growth schemes per category by trailing 3-year NAV CAGR at the previous month-end. Equal weight across 17 categories, then equal weight within each category. Overseas, defunct, unclaimed and named closed-series schemes are excluded. Only schemes with paired positive NAVs are ranked; ties use AMFI code. Nifty comparison: all eligible plain Nifty 50 Regular Growth index funds, equally weighted. Reviews run monthly on the next successful scheduled GitHub refresh; implementation uses available NAVs after the ranking date. No real transactions. Category assignments use the provider’s current scheme master rather than historical point-in-time classifications. Unadjusted NAVs can be affected by mergers or unit splits; rankings are research signals, not recommendations. Fees are reflected in NAV; investor taxes, exit loads and transaction costs are excluded.",
     "source": "AMFI NAV history and scheme master via Tigzig; MFapi fallback for missing constituent NAVs, with matching-date and anchor checks",
@@ -1469,14 +1484,16 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-17T17:11:08.903Z",
+    "checkedAt": "2026-12-17T19:01:57.997Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
       "monthly": "ok",
-      "index": "ok"
+      "index": "pending"
     },
-    "warnings": [],
+    "warnings": [
+      "Index awaiting 2 NAV(s) for 2026-12-17 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+    ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
   }
