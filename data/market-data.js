@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-19T10:04:34.184Z",
+  "publishedAt": "2026-12-19T15:49:51.506Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,17 +98,17 @@ window.MFD_PUBLIC_DATA = {
         "low": 18040.65
       }
     ],
-    "fetchedAt": "2026-12-19T10:04:34.184Z"
+    "fetchedAt": "2026-12-19T15:49:51.506Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
       "start": "2026-12-11",
       "end": "2026-12-18",
-      "summary": "Healthcare had the highest average return (3.65%) and Technology the lowest (-0.96%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (3.65%) and Technology the lowest (-1.02%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-19T10:04:52.519Z",
+      "fetchedAt": "2026-12-19T15:50:07.850Z",
       "rows": [
         {
           "category": "Large cap",
@@ -202,13 +202,13 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 11,
-          "count": 11,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": -0.9555470042214083,
-          "median": -1.5082983337191602,
+          "change": -1.0202727109926,
+          "median": -1.523168226939281,
           "up": 4,
-          "down": 7
+          "down": 8
         },
         {
           "category": "Infrastructure",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (9.70%) and Infrastructure the lowest (-0.04%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-19T10:04:52.540Z",
+      "fetchedAt": "2026-12-19T15:50:07.872Z",
       "rows": [
         {
           "category": "Large cap",
@@ -383,12 +383,12 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Technology",
-          "eligible": 11,
-          "count": 11,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 3.3995648885192384,
-          "median": 3.3753716222613583,
-          "up": 11,
+          "change": 3.2885013138916044,
+          "median": 3.28503892923776,
+          "up": 12,
           "down": 0
         },
         {
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-19T10:04:52.556Z",
+      "checkedAt": "2026-12-19T15:50:07.889Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1479,7 +1479,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-19T10:04:34.184Z",
+    "checkedAt": "2026-12-19T15:49:51.506Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
