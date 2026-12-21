@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-21T20:10:53.859Z",
+  "publishedAt": "2026-12-21T22:05:34.647Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17972.6
       }
     ],
-    "fetchedAt": "2026-12-21T20:10:53.859Z"
+    "fetchedAt": "2026-12-21T22:05:34.647Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (1.45%) and Banking & financial services the lowest (-1.90%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-21T20:11:06.520Z",
+      "fetchedAt": "2026-12-21T22:05:47.793Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (7.26%) and Banking & financial services the lowest (-2.19%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-21T20:11:06.532Z",
+      "fetchedAt": "2026-12-21T22:05:47.808Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-21T20:11:12.373Z",
+      "checkedAt": "2026-12-21T22:05:53.774Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1475,11 +1475,6 @@ window.MFD_PUBLIC_DATA = {
       "total": 74,
       "pending": [
         {
-          "code": "105968",
-          "name": "Kotak Arbitrage Fund - Regular Plan - Growth",
-          "lastDate": null
-        },
-        {
           "code": "120577",
           "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
           "lastDate": null
@@ -1487,26 +1482,6 @@ window.MFD_PUBLIC_DATA = {
         {
           "code": "100522",
           "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        },
-        {
-          "code": "152170",
-          "name": "Kotak Consumption Fund - Regular plan - Growth Option",
-          "lastDate": null
-        },
-        {
-          "code": "140176",
-          "name": "Edelweiss Liquid Fund - Retail Plan - Growth Option",
-          "lastDate": null
-        },
-        {
-          "code": "148974",
-          "name": "Kotak Nifty 50 Index Fund - Regular Plan-Growth",
-          "lastDate": null
-        },
-        {
-          "code": "149252",
-          "name": "Edelweiss Nifty 50 Index Fund Regular Plan Growth",
           "lastDate": null
         }
       ]
@@ -1519,7 +1494,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-21T20:10:53.859Z",
+    "checkedAt": "2026-12-21T22:05:34.647Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
@@ -1527,7 +1502,7 @@ window.MFD_PUBLIC_DATA = {
       "index": "pending"
     },
     "warnings": [
-      "Index awaiting 7 NAV(s) for 2026-12-21 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+      "Index awaiting 2 NAV(s) for 2026-12-21 after primary and MFapi checks; automatic catch-up checks remain scheduled."
     ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
