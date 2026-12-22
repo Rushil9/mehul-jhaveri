@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-22T20:26:53.720Z",
+  "publishedAt": "2026-12-22T22:26:34.670Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17660.7
       }
     ],
-    "fetchedAt": "2026-12-22T20:26:53.720Z"
+    "fetchedAt": "2026-12-22T22:26:34.670Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Healthcare had the highest average return (1.02%) and Banking & financial services the lowest (-2.25%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-22T20:27:06.763Z",
+      "fetchedAt": "2026-12-22T22:26:48.037Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (7.47%) and Banking & financial services the lowest (-2.91%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-22T20:27:06.775Z",
+      "fetchedAt": "2026-12-22T22:26:48.060Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-22T20:27:14.488Z",
+      "checkedAt": "2026-12-22T22:26:54.174Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1485,11 +1485,6 @@
           "lastDate": null
         },
         {
-          "code": "150661",
-          "name": "LIC MF Multi Cap Fund-Regular Plan-Growth",
-          "lastDate": null
-        },
-        {
           "code": "152084",
           "name": "HDFC Pharma and Healthcare Fund - Growth Option",
           "lastDate": null
@@ -1505,11 +1500,6 @@
           "lastDate": null
         },
         {
-          "code": "152058",
-          "name": "HDFC Technology Fund - Growth Option",
-          "lastDate": null
-        },
-        {
           "code": "107763",
           "name": "LIC MF Infrastructure Fund-Regular Plan-Growth",
           "lastDate": null
@@ -1517,11 +1507,6 @@
         {
           "code": "101201",
           "name": "LIC MF Nifty 50 Index Fund-Regular Plan-Growth",
-          "lastDate": null
-        },
-        {
-          "code": "101525",
-          "name": "HDFC Nifty 50 Index Fund - Growth Plan",
           "lastDate": null
         }
       ]
@@ -1534,7 +1519,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-22T20:26:53.720Z",
+    "checkedAt": "2026-12-22T22:26:34.670Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
@@ -1542,7 +1527,7 @@
       "index": "pending"
     },
     "warnings": [
-      "Index awaiting 9 NAV(s) for 2026-12-22 after primary and MFapi checks; automatic catch-up checks remain scheduled."
+      "Index awaiting 6 NAV(s) for 2026-12-22 after primary and MFapi checks; automatic catch-up checks remain scheduled."
     ],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
