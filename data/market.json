@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-24T11:30:25.434Z",
+  "publishedAt": "2026-12-24T17:39:27.769Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17862.35
       }
     ],
-    "fetchedAt": "2026-12-24T11:30:25.434Z"
+    "fetchedAt": "2026-12-24T17:39:27.769Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Healthcare had the highest average return (2.03%) and Banking & financial services the lowest (-0.70%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-24T11:30:39.080Z",
+      "fetchedAt": "2026-12-24T17:39:40.280Z",
       "rows": [
         {
           "category": "Large cap",
@@ -202,13 +202,13 @@
         },
         {
           "category": "Technology",
-          "eligible": 11,
-          "count": 11,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": -0.44906523976475543,
-          "median": -0.4393344550383316,
+          "change": -0.4427452738306959,
+          "median": -0.4062800517971865,
           "up": 5,
-          "down": 6
+          "down": 7
         },
         {
           "category": "Infrastructure",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (8.41%) and Infrastructure the lowest (-0.66%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-24T11:30:39.104Z",
+      "fetchedAt": "2026-12-24T17:39:40.302Z",
       "rows": [
         {
           "category": "Large cap",
@@ -383,12 +383,12 @@
         },
         {
           "category": "Technology",
-          "eligible": 11,
-          "count": 11,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 1.4934626000501618,
-          "median": 1.1871777419234286,
-          "up": 11,
+          "change": 1.5686678034522616,
+          "median": 1.267434643363241,
+          "up": 12,
           "down": 0
         },
         {
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-24T11:30:39.121Z",
+      "checkedAt": "2026-12-24T17:39:40.319Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1494,7 +1494,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-24T11:30:25.434Z",
+    "checkedAt": "2026-12-24T17:39:27.769Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
