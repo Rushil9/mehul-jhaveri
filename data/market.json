@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-25T00:16:54.053Z",
+  "publishedAt": "2026-12-25T08:05:06.812Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,17 +98,17 @@
         "low": 17862.35
       }
     ],
-    "fetchedAt": "2026-12-25T00:16:54.053Z"
+    "fetchedAt": "2026-12-25T08:05:06.812Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
       "start": "2026-12-17",
       "end": "2026-12-24",
-      "summary": "Healthcare had the highest average return (0.65%) and Technology the lowest (-1.95%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (0.69%) and Technology the lowest (-1.80%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-25T00:17:08.259Z",
+      "fetchedAt": "2026-12-25T08:05:20.300Z",
       "rows": [
         {
           "category": "Large cap",
@@ -122,13 +122,13 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 38,
+          "count": 38,
           "coverage": 100,
-          "change": -1.4491359041664813,
+          "change": -1.4720328538094247,
           "median": -1.4699340028425434,
           "up": 0,
-          "down": 36
+          "down": 38
         },
         {
           "category": "Mid cap",
@@ -152,13 +152,13 @@
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": -1.473332131370999,
-          "median": -1.5330305124913512,
+          "change": -1.4596122707183188,
+          "median": -1.5301925334478717,
           "up": 0,
-          "down": 45
+          "down": 46
         },
         {
           "category": "Multi cap",
@@ -182,12 +182,12 @@
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 0.6471689939946963,
-          "median": 0.6578947368421018,
-          "up": 14,
+          "change": 0.6891650125083858,
+          "median": 0.6973620225499855,
+          "up": 15,
           "down": 3
         },
         {
@@ -202,13 +202,13 @@
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": -1.9523661403309431,
-          "median": -2.256907363995092,
+          "change": -1.801550628221069,
+          "median": -1.873399930607783,
           "up": 0,
-          "down": 6
+          "down": 12
         },
         {
           "category": "Infrastructure",
@@ -286,10 +286,10 @@
       "period": "monthly",
       "start": "2026-11-23",
       "end": "2026-12-24",
-      "summary": "Healthcare had the highest average return (8.21%) and Infrastructure the lowest (-1.44%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (8.17%) and Infrastructure the lowest (-1.44%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-25T00:17:08.282Z",
+      "fetchedAt": "2026-12-25T08:05:20.324Z",
       "rows": [
         {
           "category": "Large cap",
@@ -303,13 +303,13 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 38,
+          "count": 38,
           "coverage": 100,
-          "change": 0.35431196415328065,
+          "change": 0.354322603660413,
           "median": 0.3640231983998432,
-          "up": 21,
-          "down": 15
+          "up": 22,
+          "down": 16
         },
         {
           "category": "Mid cap",
@@ -333,12 +333,12 @@
         },
         {
           "category": "Flexi cap",
-          "eligible": 45,
-          "count": 45,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 0.33922652037939316,
-          "median": 0.3314944618791893,
-          "up": 29,
+          "change": 0.3471520254701839,
+          "median": 0.3468129319225244,
+          "up": 30,
           "down": 16
         },
         {
@@ -363,12 +363,12 @@
         },
         {
           "category": "Healthcare",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": 8.21035303197199,
-          "median": 8.382762486889227,
-          "up": 17,
+          "change": 8.17392985889719,
+          "median": 8.27034474530427,
+          "up": 18,
           "down": 0
         },
         {
@@ -383,13 +383,13 @@
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 0.13587088633876254,
+          "change": -0.20224689517361716,
           "median": -0.6035916369789784,
-          "up": 2,
-          "down": 4
+          "up": 3,
+          "down": 9
         },
         {
           "category": "Infrastructure",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-25T00:17:10.755Z",
+      "checkedAt": "2026-12-25T08:05:20.343Z",
       "reviewWarning": "",
       "points": [
         {
@@ -595,6 +595,11 @@
           "date": "2026-12-23",
           "level": 1021.3386718395152,
           "nifty": 1010.9006112168021
+        },
+        {
+          "date": "2026-12-24",
+          "level": 1015.1330802993824,
+          "nifty": 1001.1742861464907
         }
       ],
       "book": [
@@ -1485,23 +1490,8 @@
         }
       ]
     },
-    "pendingNavs": {
-      "date": "2026-12-24",
-      "total": 74,
-      "pending": [
-        {
-          "code": "120577",
-          "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
-          "lastDate": null
-        },
-        {
-          "code": "100522",
-          "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        }
-      ]
-    },
-    "brief": "From 2026-12-22 to 2026-12-23, the MFD category-leader model moved +0.41%, versus +0.24% for the Nifty 50 fund basket, a difference of 0.18 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
+    "pendingNavs": null,
+    "brief": "From 2026-12-23 to 2026-12-24, the MFD category-leader model moved -0.61%, versus -0.96% for the Nifty 50 fund basket, a difference of 0.35 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
     "rules": "Top 3 eligible Regular Growth schemes per category by trailing 3-year NAV CAGR at the previous month-end. Equal weight across 17 categories, then equal weight within each category. Overseas, defunct, unclaimed and named closed-series schemes are excluded. Only schemes with paired positive NAVs are ranked; ties use AMFI code. Nifty comparison: all eligible plain Nifty 50 Regular Growth index funds, equally weighted. Reviews run monthly on the next successful scheduled GitHub refresh; implementation uses available NAVs after the ranking date. No real transactions. Category assignments use the provider’s current scheme master rather than historical point-in-time classifications. Unadjusted NAVs can be affected by mergers or unit splits; rankings are research signals, not recommendations. Fees are reflected in NAV; investor taxes, exit loads and transaction costs are excluded.",
     "source": "AMFI NAV history and scheme master via Tigzig; MFapi fallback for missing constituent NAVs, with matching-date and anchor checks",
     "navFallback": [],
@@ -1509,16 +1499,14 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-25T00:16:54.053Z",
+    "checkedAt": "2026-12-25T08:05:06.812Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
       "monthly": "ok",
-      "index": "pending"
+      "index": "ok"
     },
-    "warnings": [
-      "Index awaiting 2 NAV(s) for 2026-12-24 after primary and MFapi checks; automatic catch-up checks remain scheduled."
-    ],
+    "warnings": [],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
   }
