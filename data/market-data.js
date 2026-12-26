@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-26T21:04:36.202Z",
+  "publishedAt": "2026-12-26T23:41:34.657Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -21,10 +21,10 @@ window.MFD_PUBLIC_DATA = {
       },
       {
         "name": "SENSEX",
-        "value": 82141.19,
+        "value": 82179.2,
         "previousClose": 82965.328125,
-        "change": -0.9933524565325702,
-        "points": -824.1381249999977,
+        "change": -0.9475381376369385,
+        "points": -786.1281250000029,
         "asOf": "2026-12-24T10:12:25.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17862.35
       }
     ],
-    "fetchedAt": "2026-12-26T21:04:36.202Z"
+    "fetchedAt": "2026-12-26T23:41:34.657Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (0.69%) and Technology the lowest (-1.80%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-26T21:04:50.770Z",
+      "fetchedAt": "2026-12-26T23:41:48.712Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (8.17%) and Infrastructure the lowest (-1.44%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-26T21:04:50.792Z",
+      "fetchedAt": "2026-12-26T23:41:48.743Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-26T21:04:50.810Z",
+      "checkedAt": "2026-12-26T23:41:48.767Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1499,7 +1499,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-26T21:04:36.202Z",
+    "checkedAt": "2026-12-26T23:41:34.657Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
