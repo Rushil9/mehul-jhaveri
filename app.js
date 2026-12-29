@@ -31,3 +31,10 @@ if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWo
 // Service links carry only the chosen enquiry topic into the local contact form.
 document.querySelectorAll('[data-review-topic]').forEach(link=>link.addEventListener('click',()=>{const select=document.querySelector('#review-form select[name="topic"]');if([...select.options].some(o=>o.value===link.dataset.reviewTopic))select.value=link.dataset.reviewTopic;}));
 document.querySelectorAll('[data-open-calculator]').forEach(link=>link.addEventListener('click',()=>{document.querySelector(`[data-calculator="${link.dataset.openCalculator}"]`)?.click();}));
+
+// Keep an open page current without background provider polling in hidden tabs.
+let lastAutoRefresh=Date.now();
+function autoRefresh(){if(document.hidden||location.protocol==='file:'||refreshing||Date.now()-lastAutoRefresh<300000)return;lastAutoRefresh=Date.now();void refreshData();}
+setInterval(autoRefresh,300000);
+document.addEventListener('visibilitychange',autoRefresh);
+window.addEventListener('online',autoRefresh);
