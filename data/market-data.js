@@ -1,48 +1,48 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-29T05:57:08.785Z",
+  "publishedAt": "2026-12-29T06:05:52.635Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
       {
         "name": "NIFTY 50",
-        "value": 25287.2,
+        "value": 25271.5,
         "previousClose": 25390.65,
-        "change": -0.41,
-        "points": -103.45000000000073,
-        "asOf": "2026-12-29T05:56:00.000Z",
+        "change": -0.47,
+        "points": -119.15000000000146,
+        "asOf": "2026-12-29T06:05:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 11,
-        "declines": 39,
+        "advances": 9,
+        "declines": 41,
         "unchanged": 0,
         "high": 25428.95,
-        "low": 25277.05
+        "low": 25269.45
       },
       {
         "name": "SENSEX",
-        "value": 82379.69,
+        "value": 82339.47,
         "previousClose": 82519.078125,
-        "change": -0.1689162411495304,
-        "points": -139.38812499999767,
-        "asOf": "2026-12-29T05:42:08.000Z",
+        "change": -0.21765648511963276,
+        "points": -179.60812499999884,
+        "asOf": "2026-12-29T05:50:50.000Z",
         "source": "Yahoo Finance · snapshot may be delayed",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/"
       },
       {
         "name": "NIFTY BANK",
-        "value": 63050.5,
+        "value": 63012.05,
         "previousClose": 63391.75,
-        "change": -0.54,
-        "points": -341.25,
-        "asOf": "2026-12-29T05:56:00.000Z",
+        "change": -0.6,
+        "points": -379.6999999999971,
+        "asOf": "2026-12-29T06:05:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 3,
-        "declines": 11,
+        "advances": 2,
+        "declines": 12,
         "unchanged": 0,
         "high": 63522.9,
-        "low": 63000.1
+        "low": 62994.25
       }
     ],
     "segments": [
@@ -50,32 +50,32 @@ window.MFD_PUBLIC_DATA = {
         "segment": "Large cap",
         "name": "NIFTY 100",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-100",
-        "value": 26117.8,
+        "value": 26102.7,
         "previousClose": 26220.4,
-        "change": -0.39,
-        "points": -102.60000000000218,
-        "asOf": "2026-12-29T05:56:00.000Z",
+        "change": -0.45,
+        "points": -117.70000000000073,
+        "asOf": "2026-12-29T06:05:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 25,
-        "declines": 75,
+        "advances": 24,
+        "declines": 76,
         "unchanged": 0,
         "high": 26259.75,
-        "low": 26109.3
+        "low": 26101.05
       },
       {
         "segment": "Mid cap",
         "name": "NIFTY MIDCAP 150",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-midcap-150",
-        "value": 22342.3,
+        "value": 22338.4,
         "previousClose": 22373.65,
-        "change": -0.14,
-        "points": -31.350000000002183,
-        "asOf": "2026-12-29T05:56:00.000Z",
+        "change": -0.16,
+        "points": -35.25,
+        "asOf": "2026-12-29T06:05:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 58,
-        "declines": 92,
+        "advances": 54,
+        "declines": 96,
         "unchanged": 0,
         "high": 22410.05,
         "low": 22272.3
@@ -84,21 +84,21 @@ window.MFD_PUBLIC_DATA = {
         "segment": "Small cap",
         "name": "NIFTY SMALLCAP 250",
         "url": "https://www.niftyindices.com/indices/equity/broad-based-indices/niftysmallcap250",
-        "value": 17853.4,
+        "value": 17854.9,
         "previousClose": 17822.85,
-        "change": 0.17,
-        "points": 30.55000000000291,
-        "asOf": "2026-12-29T05:56:00.000Z",
+        "change": 0.18,
+        "points": 32.05000000000291,
+        "asOf": "2026-12-29T06:05:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 118,
-        "declines": 130,
-        "unchanged": 2,
+        "advances": 113,
+        "declines": 137,
+        "unchanged": 0,
         "high": 17923.6,
         "low": 17775.9
       }
     ],
-    "fetchedAt": "2026-12-29T05:57:08.785Z"
+    "fetchedAt": "2026-12-29T06:05:52.635Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (0.82%) and Technology the lowest (-2.26%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-29T05:57:18.407Z",
+      "fetchedAt": "2026-12-29T06:06:08.079Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (6.92%) and Infrastructure the lowest (-1.68%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-29T05:57:18.418Z",
+      "fetchedAt": "2026-12-29T06:06:08.108Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-29T05:57:18.428Z",
+      "checkedAt": "2026-12-29T06:06:08.129Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1504,7 +1504,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-29T05:57:08.785Z",
+    "checkedAt": "2026-12-29T06:05:52.635Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
