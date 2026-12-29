@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-29T18:44:18.077Z",
+  "publishedAt": "2026-12-29T21:14:34.955Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17774.6
       }
     ],
-    "fetchedAt": "2026-12-29T18:44:18.077Z"
+    "fetchedAt": "2026-12-29T21:14:34.955Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (0.78%) and Technology the lowest (-1.81%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-29T18:44:30.212Z",
+      "fetchedAt": "2026-12-29T21:14:49.222Z",
       "rows": [
         {
           "category": "Large cap",
@@ -122,9 +122,9 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Large & mid cap",
-          "eligible": 33,
+          "eligible": 34,
           "count": 33,
-          "coverage": 100,
+          "coverage": 97.05882352941177,
           "change": -0.2485200410959043,
           "median": -0.2078569943878561,
           "up": 6,
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (7.10%) and Infrastructure the lowest (-2.01%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-29T18:44:30.271Z",
+      "fetchedAt": "2026-12-29T21:14:49.258Z",
       "rows": [
         {
           "category": "Large cap",
@@ -303,9 +303,9 @@ window.MFD_PUBLIC_DATA = {
         },
         {
           "category": "Large & mid cap",
-          "eligible": 33,
+          "eligible": 34,
           "count": 33,
-          "coverage": 100,
+          "coverage": 97.05882352941177,
           "change": -0.10639465432015457,
           "median": 0.05187430037951746,
           "up": 17,
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-29T18:45:00.766Z",
+      "checkedAt": "2026-12-29T21:14:59.476Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1554,7 +1554,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-29T18:44:18.077Z",
+    "checkedAt": "2026-12-29T21:14:34.955Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
