@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-30T23:15:22.296Z",
+  "publishedAt": "2026-12-31T00:08:15.402Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -91,14 +91,14 @@ window.MFD_PUBLIC_DATA = {
         "asOf": "2026-12-30T10:10:00.000Z",
         "source": "NSE India · snapshot may be delayed",
         "sourceUrl": "https://www.nseindia.com/market-data/live-market-indices",
-        "advances": 54,
-        "declines": 196,
+        "advances": 55,
+        "declines": 195,
         "unchanged": 0,
         "high": 17904.95,
         "low": 17477.7
       }
     ],
-    "fetchedAt": "2026-12-30T23:15:22.296Z"
+    "fetchedAt": "2026-12-31T00:08:15.402Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Corporate bond had the highest average return (0.17%) and Infrastructure the lowest (-2.18%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-30T23:15:35.043Z",
+      "fetchedAt": "2026-12-31T00:08:26.880Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (5.27%) and Infrastructure the lowest (-4.48%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-30T23:15:35.073Z",
+      "fetchedAt": "2026-12-31T00:08:26.908Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-30T23:15:37.828Z",
+      "checkedAt": "2026-12-31T00:08:30.238Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1529,7 +1529,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-30T23:15:22.296Z",
+    "checkedAt": "2026-12-31T00:08:15.402Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
