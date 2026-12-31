@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2026-12-31T22:16:49.722Z",
+  "publishedAt": "2026-12-31T22:51:13.914Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@ window.MFD_PUBLIC_DATA = {
         "low": 17323.4
       }
     ],
-    "fetchedAt": "2026-12-31T22:16:49.722Z"
+    "fetchedAt": "2026-12-31T22:51:13.914Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Technology had the highest average return (0.67%) and Small cap the lowest (-0.48%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-31T22:17:05.123Z",
+      "fetchedAt": "2026-12-31T22:51:24.978Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@ window.MFD_PUBLIC_DATA = {
       "summary": "Healthcare had the highest average return (5.12%) and Infrastructure the lowest (-3.54%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2026-12-31T22:17:05.146Z",
+      "fetchedAt": "2026-12-31T22:51:25.035Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@ window.MFD_PUBLIC_DATA = {
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2026-12-31T22:17:17.937Z",
+      "checkedAt": "2026-12-31T22:51:35.104Z",
       "reviewWarning": "Waiting for an observation after month-end before implementing the review",
       "points": [
         {
@@ -1549,7 +1549,7 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2026-12-31T22:16:49.722Z",
+    "checkedAt": "2026-12-31T22:51:13.914Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
