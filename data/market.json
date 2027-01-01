@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2027-01-01T20:33:09.625Z",
+  "publishedAt": "2027-01-01T21:21:07.809Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17483.9
       }
     ],
-    "fetchedAt": "2027-01-01T20:33:09.625Z"
+    "fetchedAt": "2027-01-01T21:21:07.809Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Technology had the highest average return (0.81%) and Infrastructure the lowest (-0.72%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-01T20:33:24.337Z",
+      "fetchedAt": "2027-01-01T21:21:20.968Z",
       "rows": [
         {
           "category": "Large cap",
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (5.31%) and Infrastructure the lowest (-3.90%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-01T20:33:24.408Z",
+      "fetchedAt": "2027-01-01T21:21:21.041Z",
       "rows": [
         {
           "category": "Large cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2026-12",
-      "checkedAt": "2027-01-01T20:34:24.631Z",
+      "checkedAt": "2027-01-01T21:21:32.683Z",
       "reviewWarning": "Waiting for an observation after month-end before implementing the review",
       "points": [
         {
@@ -1549,7 +1549,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2027-01-01T20:33:09.625Z",
+    "checkedAt": "2027-01-01T21:21:07.809Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
