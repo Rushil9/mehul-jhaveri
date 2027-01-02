@@ -1,6 +1,6 @@
 window.MFD_PUBLIC_DATA = {
   "schema": 1,
-  "publishedAt": "2027-01-02T01:42:47.217Z",
+  "publishedAt": "2027-01-02T08:29:03.419Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,186 +98,186 @@ window.MFD_PUBLIC_DATA = {
         "low": 17483.9
       }
     ],
-    "fetchedAt": "2027-01-02T01:42:47.217Z"
+    "fetchedAt": "2027-01-02T08:29:03.419Z"
   },
   "snapshots": {
     "weekly": {
       "period": "weekly",
       "start": "2026-12-24",
       "end": "2027-01-01",
-      "summary": "Technology had the highest average return (0.81%) and Infrastructure the lowest (-0.72%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Consumption had the highest average return (0.79%) and Infrastructure the lowest (-0.74%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-02T01:42:58.207Z",
+      "fetchedAt": "2027-01-02T08:29:16.748Z",
       "rows": [
         {
           "category": "Large cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 37,
+          "count": 37,
           "coverage": 100,
-          "change": 0.03467831533804212,
-          "median": 0.013937187210855129,
-          "up": 19,
+          "change": 0.035320799040580796,
+          "median": 0.01871494388268058,
+          "up": 20,
           "down": 15
         },
         {
           "category": "Large & mid cap",
-          "eligible": 37,
-          "count": 36,
-          "coverage": 97.2972972972973,
-          "change": 0.11355080946277418,
-          "median": 0.1965214890970901,
+          "eligible": 38,
+          "count": 37,
+          "coverage": 97.36842105263158,
+          "change": 0.1042512350718142,
+          "median": 0.18232435502758548,
           "up": 21,
-          "down": 15
+          "down": 16
         },
         {
           "category": "Mid cap",
-          "eligible": 32,
-          "count": 32,
+          "eligible": 33,
+          "count": 33,
           "coverage": 100,
-          "change": 0.14525012599637538,
-          "median": 0.18322677392305087,
+          "change": 0.13616753256708053,
+          "median": 0.09606147934677622,
           "up": 19,
-          "down": 13
+          "down": 14
         },
         {
           "category": "Small cap",
-          "eligible": 35,
-          "count": 35,
+          "eligible": 36,
+          "count": 36,
           "coverage": 100,
-          "change": -0.2556306377226448,
-          "median": -0.28576733770060425,
+          "change": -0.26915690038726975,
+          "median": -0.29455094831405404,
           "up": 10,
-          "down": 25
+          "down": 26
         },
         {
           "category": "Flexi cap",
-          "eligible": 44,
-          "count": 44,
+          "eligible": 46,
+          "count": 46,
           "coverage": 100,
-          "change": 0.00441585087024656,
+          "change": 0.005035737277475435,
           "median": 0.07868409882894056,
-          "up": 24,
-          "down": 19
+          "up": 25,
+          "down": 20
         },
         {
           "category": "Multi cap",
-          "eligible": 31,
-          "count": 31,
+          "eligible": 32,
+          "count": 32,
           "coverage": 100,
-          "change": -0.18343163442047222,
-          "median": -0.22026431718060735,
-          "up": 11,
+          "change": -0.1753936089785946,
+          "median": -0.2187523898379118,
+          "up": 12,
           "down": 19
         },
         {
           "category": "Arbitrage",
-          "eligible": 38,
-          "count": 38,
+          "eligible": 39,
+          "count": 39,
           "coverage": 100,
-          "change": 0.13836785829530154,
-          "median": 0.1390819491763562,
-          "up": 38,
+          "change": 0.13819893699339703,
+          "median": 0.1386398036148151,
+          "up": 39,
           "down": 0
         },
         {
           "category": "Healthcare",
-          "eligible": 16,
-          "count": 16,
+          "eligible": 17,
+          "count": 17,
           "coverage": 100,
-          "change": -0.13203835675534223,
-          "median": -0.20875612651981568,
+          "change": -0.1585811764303744,
+          "median": -0.20943788628841054,
           "up": 4,
-          "down": 12
+          "down": 13
         },
         {
           "category": "Banking & financial services",
-          "eligible": 26,
-          "count": 26,
+          "eligible": 27,
+          "count": 27,
           "coverage": 100,
-          "change": 0.133429842104957,
-          "median": -0.008159978216076835,
-          "up": 12,
+          "change": 0.12989061057444737,
+          "median": -0.006622516556287206,
+          "up": 13,
           "down": 14
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": 0.813799098386586,
-          "median": 0.9345116614338345,
-          "up": 5,
-          "down": 1
+          "change": 0.6024768080976924,
+          "median": 0.6995942219205631,
+          "up": 10,
+          "down": 2
         },
         {
           "category": "Infrastructure",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": -0.7185641397532133,
-          "median": -0.6620860123295214,
+          "change": -0.7380779991999101,
+          "median": -0.756934020346417,
           "up": 1,
-          "down": 16
+          "down": 17
         },
         {
           "category": "Consumption",
-          "eligible": 24,
-          "count": 24,
+          "eligible": 25,
+          "count": 25,
           "coverage": 100,
-          "change": 0.7876990569780803,
-          "median": 0.835359533382285,
-          "up": 23,
+          "change": 0.7898692966254637,
+          "median": 0.8419550481626681,
+          "up": 24,
           "down": 1
         },
         {
           "category": "ELSS",
-          "eligible": 48,
-          "count": 48,
+          "eligible": 49,
+          "count": 49,
           "coverage": 100,
-          "change": -0.10669807844320513,
-          "median": -0.1127622144441287,
-          "up": 18,
+          "change": -0.10329908736264001,
+          "median": -0.11256046977045076,
+          "up": 19,
           "down": 30
         },
         {
           "category": "Balanced advantage",
-          "eligible": 38,
-          "count": 37,
-          "coverage": 97.36842105263158,
-          "change": 0.05438010330082177,
-          "median": 0.01955416503716112,
+          "eligible": 39,
+          "count": 38,
+          "coverage": 97.43589743589743,
+          "change": 0.04874994476909919,
+          "median": 0.01636643412638028,
           "up": 21,
-          "down": 14
+          "down": 15
         },
         {
           "category": "Aggressive hybrid",
-          "eligible": 30,
-          "count": 30,
+          "eligible": 31,
+          "count": 31,
           "coverage": 100,
-          "change": -0.07575966319545197,
-          "median": -0.10142678717532383,
+          "change": -0.08444691251938304,
+          "median": -0.11244377811094886,
           "up": 12,
-          "down": 18
+          "down": 19
         },
         {
           "category": "Liquid",
-          "eligible": 52,
-          "count": 52,
+          "eligible": 53,
+          "count": 53,
           "coverage": 100,
-          "change": 0.2159554215864684,
-          "median": 0.22638615079905167,
-          "up": 51,
+          "change": 0.2162132121234097,
+          "median": 0.22640625349823473,
+          "up": 52,
           "down": 0
         },
         {
           "category": "Corporate bond",
-          "eligible": 21,
-          "count": 21,
+          "eligible": 22,
+          "count": 22,
           "coverage": 100,
-          "change": 0.1733998084231903,
-          "median": 0.18056890894648792,
-          "up": 21,
+          "change": 0.1720626639127027,
+          "median": 0.17859372831401377,
+          "up": 22,
           "down": 0
         }
       ]
@@ -286,179 +286,179 @@ window.MFD_PUBLIC_DATA = {
       "period": "monthly",
       "start": "2026-12-01",
       "end": "2027-01-01",
-      "summary": "Healthcare had the highest average return (5.31%) and Infrastructure the lowest (-3.90%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
+      "summary": "Healthcare had the highest average return (5.33%) and Infrastructure the lowest (-3.92%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-02T01:42:58.237Z",
+      "fetchedAt": "2027-01-02T08:29:16.773Z",
       "rows": [
         {
           "category": "Large cap",
-          "eligible": 36,
-          "count": 36,
+          "eligible": 37,
+          "count": 37,
           "coverage": 100,
-          "change": -2.0493865330562007,
-          "median": -2.1301501918609134,
+          "change": -2.049084604350526,
+          "median": -2.0885140201564845,
           "up": 1,
-          "down": 35
+          "down": 36
         },
         {
           "category": "Large & mid cap",
-          "eligible": 37,
-          "count": 36,
-          "coverage": 97.2972972972973,
-          "change": -1.5046702189519907,
-          "median": -1.4373154396849885,
-          "up": 4,
-          "down": 32
-        },
-        {
-          "category": "Mid cap",
-          "eligible": 32,
-          "count": 32,
-          "coverage": 100,
-          "change": -1.4419517679824294,
-          "median": -1.6990519931354697,
-          "up": 7,
-          "down": 25
-        },
-        {
-          "category": "Small cap",
-          "eligible": 35,
-          "count": 35,
-          "coverage": 100,
-          "change": -0.7542147467284851,
-          "median": -0.8959049832374832,
-          "up": 9,
-          "down": 25
-        },
-        {
-          "category": "Flexi cap",
-          "eligible": 44,
-          "count": 44,
-          "coverage": 100,
-          "change": -1.5858312780627102,
-          "median": -1.8744238108772182,
-          "up": 4,
-          "down": 40
-        },
-        {
-          "category": "Multi cap",
-          "eligible": 31,
-          "count": 31,
-          "coverage": 100,
-          "change": -1.3248677601313334,
-          "median": -1.4598540145985384,
-          "up": 4,
-          "down": 27
-        },
-        {
-          "category": "Arbitrage",
           "eligible": 38,
           "count": 37,
           "coverage": 97.36842105263158,
-          "change": 0.8029092353237788,
-          "median": 0.7932380569946496,
-          "up": 37,
+          "change": -1.5172941630918095,
+          "median": -1.5559863789072925,
+          "up": 4,
+          "down": 33
+        },
+        {
+          "category": "Mid cap",
+          "eligible": 33,
+          "count": 33,
+          "coverage": 100,
+          "change": -1.4403546037823194,
+          "median": -1.6120454303712228,
+          "up": 7,
+          "down": 26
+        },
+        {
+          "category": "Small cap",
+          "eligible": 36,
+          "count": 36,
+          "coverage": 100,
+          "change": -0.775986800527527,
+          "median": -0.9245744815594537,
+          "up": 9,
+          "down": 26
+        },
+        {
+          "category": "Flexi cap",
+          "eligible": 46,
+          "count": 46,
+          "coverage": 100,
+          "change": -1.5718523607073038,
+          "median": -1.8744238108772182,
+          "up": 4,
+          "down": 42
+        },
+        {
+          "category": "Multi cap",
+          "eligible": 32,
+          "count": 32,
+          "coverage": 100,
+          "change": -1.3422450969471966,
+          "median": -1.5675558732786476,
+          "up": 4,
+          "down": 28
+        },
+        {
+          "category": "Arbitrage",
+          "eligible": 39,
+          "count": 38,
+          "coverage": 97.43589743589743,
+          "change": 0.8030453293437007,
+          "median": 0.7940139390710921,
+          "up": 38,
           "down": 0
         },
         {
           "category": "Healthcare",
-          "eligible": 16,
-          "count": 16,
+          "eligible": 17,
+          "count": 17,
           "coverage": 100,
-          "change": 5.314216949351887,
-          "median": 5.205177237564474,
-          "up": 16,
+          "change": 5.329264845385484,
+          "median": 5.209990454979319,
+          "up": 17,
           "down": 0
         },
         {
           "category": "Banking & financial services",
-          "eligible": 26,
-          "count": 26,
+          "eligible": 27,
+          "count": 27,
           "coverage": 100,
-          "change": -2.4212785511172252,
-          "median": -2.515653453471894,
+          "change": -2.4348013449867683,
+          "median": -2.528301886792461,
           "up": 0,
-          "down": 26
+          "down": 27
         },
         {
           "category": "Technology",
-          "eligible": 6,
-          "count": 6,
+          "eligible": 12,
+          "count": 12,
           "coverage": 100,
-          "change": -1.0392253898584594,
-          "median": -1.138289666706338,
+          "change": -1.7724825105241298,
+          "median": -2.408114752172935,
           "up": 2,
-          "down": 4
+          "down": 10
         },
         {
           "category": "Infrastructure",
-          "eligible": 17,
-          "count": 17,
+          "eligible": 18,
+          "count": 18,
           "coverage": 100,
-          "change": -3.8990165104196857,
-          "median": -3.533626445204352,
+          "change": -3.922971414182869,
+          "median": -3.5478629618394986,
           "up": 0,
-          "down": 17
-        },
-        {
-          "category": "Consumption",
-          "eligible": 24,
-          "count": 24,
-          "coverage": 100,
-          "change": -0.4769076540820398,
-          "median": -0.4134695617430073,
-          "up": 6,
           "down": 18
         },
         {
-          "category": "ELSS",
-          "eligible": 48,
-          "count": 48,
+          "category": "Consumption",
+          "eligible": 25,
+          "count": 25,
           "coverage": 100,
-          "change": -1.8115147687736124,
-          "median": -2.0162524404712445,
+          "change": -0.5009474674679992,
+          "median": -0.45929018789144793,
+          "up": 6,
+          "down": 19
+        },
+        {
+          "category": "ELSS",
+          "eligible": 49,
+          "count": 49,
+          "coverage": 100,
+          "change": -1.8165421854738384,
+          "median": -2.0188675487455954,
           "up": 2,
-          "down": 46
+          "down": 47
         },
         {
           "category": "Balanced advantage",
-          "eligible": 38,
-          "count": 36,
-          "coverage": 94.73684210526315,
-          "change": -1.0004757871937546,
-          "median": -1.0573665172574187,
+          "eligible": 39,
+          "count": 37,
+          "coverage": 94.87179487179486,
+          "change": -1.0250342696717318,
+          "median": -1.106352605281935,
           "up": 5,
-          "down": 31
+          "down": 32
         },
         {
           "category": "Aggressive hybrid",
-          "eligible": 30,
-          "count": 30,
+          "eligible": 31,
+          "count": 31,
           "coverage": 100,
-          "change": -1.51622245586694,
-          "median": -1.5829092821976698,
+          "change": -1.5360182397702409,
+          "median": -1.6070124178232281,
           "up": 1,
-          "down": 29
+          "down": 30
         },
         {
           "category": "Liquid",
-          "eligible": 52,
-          "count": 52,
+          "eligible": 53,
+          "count": 53,
           "coverage": 100,
-          "change": 0.6300222284461408,
-          "median": 0.6576231488975903,
-          "up": 51,
+          "change": 0.6305216593632834,
+          "median": 0.6572051969967685,
+          "up": 52,
           "down": 0
         },
         {
           "category": "Corporate bond",
-          "eligible": 21,
-          "count": 21,
+          "eligible": 22,
+          "count": 22,
           "coverage": 100,
-          "change": 0.3936718443653746,
-          "median": 0.3953120437240498,
-          "up": 21,
+          "change": 0.39074191142883596,
+          "median": 0.3931787731748626,
+          "up": 22,
           "down": 0
         }
       ]
@@ -467,9 +467,9 @@ window.MFD_PUBLIC_DATA = {
   "model": {
     "state": {
       "inception": "2026-11-18",
-      "reviewMonth": "2026-12",
-      "checkedAt": "2027-01-02T01:43:09.309Z",
-      "reviewWarning": "Waiting for an observation after month-end before implementing the review",
+      "reviewMonth": "2027-01",
+      "checkedAt": "2027-01-02T08:29:23.010Z",
+      "reviewWarning": "",
       "points": [
         {
           "date": "2026-11-18",
@@ -620,6 +620,11 @@ window.MFD_PUBLIC_DATA = {
           "date": "2026-12-31",
           "level": 1015.8719094947825,
           "nifty": 1002.2526012156505
+        },
+        {
+          "date": "2027-01-01",
+          "level": 1015.8527200346946,
+          "nifty": 1000.8810084364698
         }
       ],
       "book": [
@@ -628,7 +633,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Taurus Large Cap Fund - Regular Plan - Growth",
           "category": "Large cap",
           "weight": 0.0196078431372549,
-          "units": 0.10653940476833605,
+          "units": 0.10918533566296118,
           "rank": 1
         },
         {
@@ -636,7 +641,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Invesco India Large Cap Fund - Regular Plan - Growth",
           "category": "Large cap",
           "weight": 0.0196078431372549,
-          "units": 0.25981099254347995,
+          "units": 0.2607157170810734,
           "rank": 2
         },
         {
@@ -644,7 +649,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "BANDHAN Large Cap Fund - Regular Plan - Growth",
           "category": "Large cap",
           "weight": 0.0196078431372549,
-          "units": 0.2362504468140166,
+          "units": 0.23834155919439537,
           "rank": 3
         },
         {
@@ -652,7 +657,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Invesco India Large & Mid Cap Fund - Regular Plan - Growth",
           "category": "Large & mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.1677973261666203,
+          "units": 0.16357625675448806,
           "rank": 1
         },
         {
@@ -660,7 +665,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Motilal Oswal Large and Midcap Fund - Regular Plan Growth",
           "category": "Large & mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.5314108498049416,
+          "units": 0.5367339726332159,
           "rank": 2
         },
         {
@@ -668,7 +673,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HSBC Large & Mid Cap Fund - Regular Growth",
           "category": "Large & mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.6430857552224686,
+          "units": 0.6366277202294188,
           "rank": 3
         },
         {
@@ -676,7 +681,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Invesco India Mid Cap Fund - Regular Plan - Growth Option",
           "category": "Mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.09580833954860961,
+          "units": 0.09294764715349514,
           "rank": 1
         },
         {
@@ -684,7 +689,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HSBC Midcap Fund - Regular Growth",
           "category": "Mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.04216624340714181,
+          "units": 0.04158217456399812,
           "rank": 2
         },
         {
@@ -692,23 +697,23 @@ window.MFD_PUBLIC_DATA = {
           "name": "WhiteOak Capital Mid Cap Fund Regular Plan Growth",
           "category": "Mid cap",
           "weight": 0.0196078431372549,
-          "units": 0.8946486501228613,
+          "units": 0.8984925249219184,
           "rank": 3
+        },
+        {
+          "code": "152232",
+          "name": "Motilal Oswal Small Cap Fund - Regular - Growth",
+          "category": "Small cap",
+          "weight": 0.0196078431372549,
+          "units": 1.1587971903702934,
+          "rank": 1
         },
         {
           "code": "145139",
           "name": "Invesco India Small Cap Fund - Regular Plan - Growth",
           "category": "Small cap",
           "weight": 0.0196078431372549,
-          "units": 0.38918522972628,
-          "rank": 1
-        },
-        {
-          "code": "147944",
-          "name": "BANDHAN SMALL CAP FUND - REGULAR PLAN GROWTH",
-          "category": "Small cap",
-          "weight": 0.0196078431372549,
-          "units": 0.3878332889527155,
+          "units": 0.3781788643439151,
           "rank": 2
         },
         {
@@ -716,7 +721,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "ITI Small Cap Fund - Regular Plan - Growth Option",
           "category": "Small cap",
           "weight": 0.0196078431372549,
-          "units": 0.5802376603830324,
+          "units": 0.5793766862518073,
           "rank": 3
         },
         {
@@ -724,15 +729,15 @@ window.MFD_PUBLIC_DATA = {
           "name": "ITI Flexi Cap Fund- Regular Plan- Growth",
           "category": "Flexi cap",
           "weight": 0.0196078431372549,
-          "units": 0.9393672053267501,
+          "units": 0.9379058069723228,
           "rank": 1
         },
         {
-          "code": "101762",
-          "name": "HDFC Flexi Cap Fund - Growth Plan",
+          "code": "149766",
+          "name": "Invesco India Flexi Cap Fund - Regular Plan - Growth",
           "category": "Flexi cap",
           "weight": 0.0196078431372549,
-          "units": 0.009029705476356988,
+          "units": 0.9539598077104411,
           "rank": 2
         },
         {
@@ -740,7 +745,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Helios Flexi Cap Fund - Regular Plan - Growth Option",
           "category": "Flexi cap",
           "weight": 0.0196078431372549,
-          "units": 1.2141349663696523,
+          "units": 1.210862053799028,
           "rank": 3
         },
         {
@@ -748,23 +753,23 @@ window.MFD_PUBLIC_DATA = {
           "name": "Axis Multicap Fund - Regular Plan - Growth",
           "category": "Multi cap",
           "weight": 0.0196078431372549,
-          "units": 0.9571198058641992,
+          "units": 0.9485086088092386,
           "rank": 1
-        },
-        {
-          "code": "152072",
-          "name": "WhiteOak Capital Multi Cap Fund Regular Plan Growth",
-          "category": "Multi cap",
-          "weight": 0.0196078431372549,
-          "units": 1.1933991130087471,
-          "rank": 2
         },
         {
           "code": "150661",
           "name": "LIC MF Multi Cap Fund-Regular Plan-Growth",
           "category": "Multi cap",
           "weight": 0.0196078431372549,
-          "units": 1.0420020515271562,
+          "units": 1.0454683286616915,
+          "rank": 2
+        },
+        {
+          "code": "152072",
+          "name": "WhiteOak Capital Multi Cap Fund Regular Plan Growth",
+          "category": "Multi cap",
+          "weight": 0.0196078431372549,
+          "units": 1.197179996693954,
           "rank": 3
         },
         {
@@ -772,7 +777,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Kotak Arbitrage Fund - Regular Plan - Growth",
           "category": "Arbitrage",
           "weight": 0.0196078431372549,
-          "units": 0.4923749343146789,
+          "units": 0.486783176152741,
           "rank": 1
         },
         {
@@ -780,7 +785,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "UTI Arbitrage Fund - Regular Plan - Growth Option",
           "category": "Arbitrage",
           "weight": 0.0196078431372549,
-          "units": 0.5267771695216481,
+          "units": 0.5207784162004714,
           "rank": 2
         },
         {
@@ -788,7 +793,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Invesco India Arbitrage Fund - Regular Plan - Growth Option",
           "category": "Arbitrage",
           "weight": 0.0196078431372549,
-          "units": 0.5775930435187523,
+          "units": 0.5710156204040951,
           "rank": 3
         },
         {
@@ -796,7 +801,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HDFC Pharma and Healthcare Fund - Growth Option",
           "category": "Healthcare",
           "weight": 0.0196078431372549,
-          "units": 0.853644079554247,
+          "units": 0.8059348891359097,
           "rank": 1
         },
         {
@@ -804,39 +809,39 @@ window.MFD_PUBLIC_DATA = {
           "name": "SBI HEALTHCARE OPPORTUNITIES FUND - REGULAR PLAN -GROWTH",
           "category": "Healthcare",
           "weight": 0.0196078431372549,
-          "units": 0.035707912275590205,
+          "units": 0.03325697655527403,
           "rank": 2
         },
         {
-          "code": "143785",
-          "name": "Mirae Asset Healthcare Fund - Regular Plan - Growth",
+          "code": "152216",
+          "name": "Kotak Healthcare Fund - Regular Plan - Growth Option",
           "category": "Healthcare",
           "weight": 0.0196078431372549,
-          "units": 0.39836269951251774,
+          "units": 1.02557310189445,
           "rank": 3
+        },
+        {
+          "code": "152208",
+          "name": "DSP Banking & Financial Services Fund - Regular - Growth",
+          "category": "Banking & financial services",
+          "weight": 0.0196078431372549,
+          "units": 1.3192052973702901,
+          "rank": 1
         },
         {
           "code": "133858",
           "name": "SBI BANKING & FINANCIAL SERVICES FUND - REGULAR PLAN - GROWTH",
           "category": "Banking & financial services",
           "weight": 0.0196078431372549,
-          "units": 0.4252118977611258,
-          "rank": 1
+          "units": 0.43575150860499984,
+          "rank": 2
         },
         {
           "code": "108378",
           "name": "Invesco India Financial Services Fund - Regular Plan - Growth",
           "category": "Banking & financial services",
           "weight": 0.0196078431372549,
-          "units": 0.12964425265289964,
-          "rank": 2
-        },
-        {
-          "code": "102401",
-          "name": "UTI Banking and Financial Services Fund - Regular Plan - Growth Option",
-          "category": "Banking & financial services",
-          "weight": 0.0196078431372549,
-          "units": 0.09399499631701039,
+          "units": 0.13273810998929766,
           "rank": 3
         },
         {
@@ -844,7 +849,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH",
           "category": "Technology",
           "weight": 0.0196078431372549,
-          "units": 0.09518182511416048,
+          "units": 0.0964920995978455,
           "rank": 1
         },
         {
@@ -852,7 +857,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Franklin India Technology Fund-Growth",
           "category": "Technology",
           "weight": 0.0196078431372549,
-          "units": 0.04048213458090604,
+          "units": 0.04135569453930403,
           "rank": 2
         },
         {
@@ -860,7 +865,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HDFC Technology Fund - Growth Option",
           "category": "Technology",
           "weight": 0.0196078431372549,
-          "units": 1.6021053027452683,
+          "units": 1.6516319058867337,
           "rank": 3
         },
         {
@@ -868,7 +873,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "LIC MF Infrastructure Fund-Regular Plan-Growth",
           "category": "Infrastructure",
           "weight": 0.0196078431372549,
-          "units": 0.3620396583063916,
+          "units": 0.3655407459028832,
           "rank": 1
         },
         {
@@ -876,7 +881,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "BANK OF INDIA Manufacturing & Infrastructure Fund-Growth",
           "category": "Infrastructure",
           "weight": 0.0196078431372549,
-          "units": 0.2919173465738311,
+          "units": 0.3009773464036568,
           "rank": 2
         },
         {
@@ -884,7 +889,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Aditya Birla Sun Life Infrastructure Fund-Growth",
           "category": "Infrastructure",
           "weight": 0.0196078431372549,
-          "units": 0.17864183021761398,
+          "units": 0.18300882749902617,
           "rank": 3
         },
         {
@@ -892,7 +897,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HSBC Consumption Fund - Regular Growth",
           "category": "Consumption",
           "weight": 0.0196078431372549,
-          "units": 1.2606471797513659,
+          "units": 1.2578974786701533,
           "rank": 1
         },
         {
@@ -900,7 +905,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Tata India Consumer Fund-Regular Plan-Growth",
           "category": "Consumption",
           "weight": 0.0196078431372549,
-          "units": 0.40950329178693745,
+          "units": 0.409205279446838,
           "rank": 2
         },
         {
@@ -908,7 +913,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Kotak Consumption Fund - Regular plan - Growth Option",
           "category": "Consumption",
           "weight": 0.0196078431372549,
-          "units": 1.4072714278180747,
+          "units": 1.4201255372161707,
           "rank": 3
         },
         {
@@ -916,7 +921,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Motilal Oswal ELSS Tax Saver Fund - Regular Plan - Growth Option",
           "category": "ELSS",
           "weight": 0.0196078431372549,
-          "units": 0.3543819542575227,
+          "units": 0.355671674463761,
           "rank": 1
         },
         {
@@ -924,7 +929,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "HSBC ELSS Tax saver Fund - Regular Growth",
           "category": "ELSS",
           "weight": 0.0196078431372549,
-          "units": 0.13635552753421554,
+          "units": 0.13832225097563927,
           "rank": 2
         },
         {
@@ -932,31 +937,31 @@ window.MFD_PUBLIC_DATA = {
           "name": "WhiteOak Capital ELSS Tax Saver Fund Regular Plan Growth",
           "category": "ELSS",
           "weight": 0.0196078431372549,
-          "units": 1.0576133333215747,
+          "units": 1.064600790218814,
           "rank": 3
+        },
+        {
+          "code": "104685",
+          "name": "ICICI Prudential Balanced Advantage Fund - Growth",
+          "category": "Balanced advantage",
+          "weight": 0.0196078431372549,
+          "units": 0.245636709643532,
+          "rank": 1
         },
         {
           "code": "131666",
           "name": "Aditya Birla Sun Life Balanced Advantage Fund - Regular Plan - Growth Option",
           "category": "Balanced advantage",
           "weight": 0.0196078431372549,
-          "units": 0.1691751591166044,
-          "rank": 1
-        },
-        {
-          "code": "145387",
-          "name": "Baroda BNP Paribas Balanced Advantage Fund-Regular Plan -Growth Option",
-          "category": "Balanced advantage",
-          "weight": 0.0196078431372549,
-          "units": 0.741620182595083,
+          "units": 0.1717423761423867,
           "rank": 2
         },
         {
-          "code": "141644",
-          "name": "Axis Balanced Advantage Fund - Regular Plan - Growth",
+          "code": "151268",
+          "name": "WhiteOak Capital Balanced Advantage Fund Regular Plan Growth",
           "category": "Balanced advantage",
           "weight": 0.0196078431372549,
-          "units": 0.8834952054131069,
+          "units": 1.298056747148518,
           "rank": 3
         },
         {
@@ -964,23 +969,23 @@ window.MFD_PUBLIC_DATA = {
           "name": "Bandhan Aggressive Hybrid Fund-Regular Plan Growth",
           "category": "Aggressive hybrid",
           "weight": 0.0196078431372549,
-          "units": 0.6740644072599999,
+          "units": 0.6775983393997146,
           "rank": 1
         },
         {
-          "code": "100356",
-          "name": "ICICI Prudential Aggressive Hybrid Fund - Growth",
+          "code": "139529",
+          "name": "BANK OF INDIA AGGRESSIVE HYBRID FUND - Regular Plan - Growth",
           "category": "Aggressive hybrid",
           "weight": 0.0196078431372549,
-          "units": 0.04761086729349488,
+          "units": 0.4734651957450442,
           "rank": 2
         },
         {
-          "code": "139529",
-          "name": "BANK OF INDIA AGGRESIVE HYBRID FUND - REGULAR  PLAN  GROWTH",
+          "code": "151120",
+          "name": "HSBC Aggressive Hybrid Fund - Regular Growth",
           "category": "Aggressive hybrid",
           "weight": 0.0196078431372549,
-          "units": 0.46292938490721514,
+          "units": 0.3253113001717145,
           "rank": 3
         },
         {
@@ -988,7 +993,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "BANK OF INDIA Liquid Fund- Regular Plan- Growth",
           "category": "Liquid",
           "weight": 0.0196078431372549,
-          "units": 0.006090723525123762,
+          "units": 0.006030146062412273,
           "rank": 1
         },
         {
@@ -996,7 +1001,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "Axis Liquid Fund - Regular Plan - Growth Option",
           "category": "Liquid",
           "weight": 0.0196078431372549,
-          "units": 0.006299978351301467,
+          "units": 0.0062376991940885015,
           "rank": 2
         },
         {
@@ -1004,23 +1009,23 @@ window.MFD_PUBLIC_DATA = {
           "name": "Edelweiss Liquid Fund - Retail Plan - Growth Option",
           "category": "Liquid",
           "weight": 0.0196078431372549,
-          "units": 0.006032080874790738,
+          "units": 0.0059720613698111755,
           "rank": 3
-        },
-        {
-          "code": "150235",
-          "name": "BARODA BNP PARIBAS CORPORATE BOND FUND - Regular Plan - GROWTH OPTION",
-          "category": "Corporate bond",
-          "weight": 0.0196078431372549,
-          "units": 0.673823496269024,
-          "rank": 1
         },
         {
           "code": "100528",
           "name": "Franklin India Corporate Debt Fund - Growth",
           "category": "Corporate bond",
           "weight": 0.0196078431372549,
-          "units": 0.1863369968554293,
+          "units": 0.18481229254786008,
+          "rank": 1
+        },
+        {
+          "code": "150235",
+          "name": "BARODA BNP PARIBAS CORPORATE BOND FUND - Regular Plan - GROWTH OPTION",
+          "category": "Corporate bond",
+          "weight": 0.0196078431372549,
+          "units": 0.6700940880126629,
           "rank": 2
         },
         {
@@ -1028,7 +1033,7 @@ window.MFD_PUBLIC_DATA = {
           "name": "DSP Corporate Bond Fund - Regular - Growth",
           "category": "Corporate bond",
           "weight": 0.0196078431372549,
-          "units": 1.1538421571725612,
+          "units": 1.1424668355813665,
           "rank": 3
         }
       ],
@@ -1037,139 +1042,139 @@ window.MFD_PUBLIC_DATA = {
           "code": "100484",
           "name": "Franklin India Index Fund- NSE Nifty 50 Index Fund - Growth",
           "weight": 0.043478260869565216,
-          "units": 0.21234686968025088
+          "units": 0.21229198102390345
         },
         {
           "code": "100822",
           "name": "UTI Nifty 50 Index Fund - Regular Plan - Growth Option",
           "weight": 0.043478260869565216,
-          "units": 0.2483567934381545
+          "units": 0.24827735764685202
         },
         {
           "code": "101201",
           "name": "LIC MF Nifty 50 Index Fund-Regular Plan-Growth",
           "weight": 0.043478260869565216,
-          "units": 0.3119323686161132
+          "units": 0.31201156931687835
         },
         {
           "code": "101314",
           "name": "Aditya Birla Sun Life Nifty 50 Index Fund - Growth - Regular Plan",
           "weight": 0.043478260869565216,
-          "units": 0.169117944102283
+          "units": 0.16910183821130514
         },
         {
           "code": "101525",
           "name": "HDFC Nifty 50 Index Fund - Growth Plan",
           "weight": 0.043478260869565216,
-          "units": 0.1802744625423447
+          "units": 0.18023580607297782
         },
         {
           "code": "112877",
           "name": "BANDHAN Nifty 50 Index Fund - Regular Plan - Growth",
           "weight": 0.043478260869565216,
-          "units": 0.7965798617068295
+          "units": 0.7965398591337374
         },
         {
           "code": "112948",
           "name": "Taurus Nifty 50 Index Fund - Regular Plan - Growth",
           "weight": 0.043478260869565216,
-          "units": 0.9071314901626923
+          "units": 0.9070429688032287
         },
         {
           "code": "113296",
           "name": "Nippon India Index Fund - Nifty 50 Plan - Growth Plan - Growth Option",
           "weight": 0.043478260869565216,
-          "units": 1.0083237419672586
+          "units": 1.0081003172383085
         },
         {
           "code": "146379",
           "name": "DSP Nifty 50 Index Fund - Regular Plan - Growth",
           "weight": 0.043478260869565216,
-          "units": 1.7695496657750664
+          "units": 1.769052375896155
         },
         {
           "code": "147795",
           "name": "Motilal Oswal Nifty 50 Index Fund - Regular plan - Growth",
           "weight": 0.043478260869565216,
-          "units": 2.0288699512419486
+          "units": 2.0287443162794565
         },
         {
           "code": "148974",
           "name": "Kotak Nifty 50 Index Fund - Regular Plan-Growth",
           "weight": 0.043478260869565216,
-          "units": 2.6316178879070793
+          "units": 2.6309894549089687
         },
         {
           "code": "149040",
           "name": "Navi Nifty 50 Index Fund-Regular Plan-Growth",
           "weight": 0.043478260869565216,
-          "units": 2.6344932935667242
+          "units": 2.633616702526362
         },
         {
           "code": "149252",
           "name": "Edelweiss Nifty 50 Index Fund Regular Plan Growth",
           "weight": 0.043478260869565216,
-          "units": 3.0074923271949747
+          "units": 3.006865867734055
         },
         {
           "code": "149371",
           "name": "Axis Nifty 50 Index Fund - Regular Plan - Growth Option",
           "weight": 0.043478260869565216,
-          "units": 2.8708928320895515
+          "units": 2.870334387644078
         },
         {
           "code": "151158",
           "name": "HSBC NIFTY 50 INDEX FUND - Regular Growth",
           "weight": 0.043478260869565216,
-          "units": 1.4813928291518321
+          "units": 1.4809158984442465
         },
         {
           "code": "152331",
           "name": "Baroda BNP Paribas Nifty 50 Index Fund - Regular Plan - Growth option",
           "weight": 0.043478260869565216,
-          "units": 3.682970028239922
+          "units": 3.6832872534147865
         },
         {
           "code": "152974",
           "name": "Mirae Asset Nifty 50 Index Fund - Regular Plan - Growth",
           "weight": 0.043478260869565216,
-          "units": 4.180224652555595
+          "units": 4.180345980152773
         },
         {
           "code": "153508",
           "name": "Bajaj Finserv Nifty 50 Index Fund - Regular - Growth",
           "weight": 0.043478260869565216,
-          "units": 4.2591352239114855
+          "units": 4.260231980125931
         },
         {
           "code": "153530",
           "name": "ANGEL ONE NIFTY 50 INDEX FUND-REGULAR-GROWTH",
           "weight": 0.043478260869565216,
-          "units": 4.210052118434464
+          "units": 4.210112573691912
         },
         {
           "code": "153710",
           "name": "Groww Nifty 50 Index Fund Regular Growth",
           "weight": 0.043478260869565216,
-          "units": 4.33269127360566
+          "units": 4.334319281294257
         },
         {
           "code": "154302",
           "name": "Choice Nifty 50 Index Fund - Regular Plan Growth",
           "weight": 0.043478260869565216,
-          "units": 3.9865871123447127
+          "units": 3.985434941632796
         },
         {
           "code": "154633",
           "name": "JioBlackRock Nifty 50 Index Fund - Regular Plan - Growth Option",
           "weight": 0.043478260869565216,
-          "units": 4.185480675220271
+          "units": 4.184848497316402
         },
         {
           "code": "154816",
           "name": "quant Nifty 50 Index Fund - Growth Option - Regular Plan",
           "weight": 0.043478260869565216,
-          "units": 3.922123926177579
+          "units": 3.93124881061253
         }
       ],
       "events": [
@@ -1507,41 +1512,81 @@ window.MFD_PUBLIC_DATA = {
           "level": 1019.2177388686684,
           "nifty": 1025.9362336005747,
           "previousReview": "2026-11"
+        },
+        {
+          "month": "2027-01",
+          "effectiveDate": "2027-01-01",
+          "recordedAt": "2027-01-02T08:29:23.010Z",
+          "rankingDate": "2026-12-31",
+          "baselineDate": "2023-12-29",
+          "added": [
+            {
+              "code": "152232",
+              "name": "Motilal Oswal Small Cap Fund - Regular - Growth"
+            },
+            {
+              "code": "149766",
+              "name": "Invesco India Flexi Cap Fund - Regular Plan - Growth"
+            },
+            {
+              "code": "152216",
+              "name": "Kotak Healthcare Fund - Regular Plan - Growth Option"
+            },
+            {
+              "code": "152208",
+              "name": "DSP Banking & Financial Services Fund - Regular - Growth"
+            },
+            {
+              "code": "104685",
+              "name": "ICICI Prudential Balanced Advantage Fund - Growth"
+            },
+            {
+              "code": "151268",
+              "name": "WhiteOak Capital Balanced Advantage Fund Regular Plan Growth"
+            },
+            {
+              "code": "151120",
+              "name": "HSBC Aggressive Hybrid Fund - Regular Growth"
+            }
+          ],
+          "removed": [
+            {
+              "code": "147944",
+              "name": "BANDHAN SMALL CAP FUND - REGULAR PLAN GROWTH"
+            },
+            {
+              "code": "101762",
+              "name": "HDFC Flexi Cap Fund - Growth Plan"
+            },
+            {
+              "code": "143785",
+              "name": "Mirae Asset Healthcare Fund - Regular Plan - Growth"
+            },
+            {
+              "code": "102401",
+              "name": "UTI Banking and Financial Services Fund - Regular Plan - Growth Option"
+            },
+            {
+              "code": "145387",
+              "name": "Baroda BNP Paribas Balanced Advantage Fund-Regular Plan -Growth Option"
+            },
+            {
+              "code": "141644",
+              "name": "Axis Balanced Advantage Fund - Regular Plan - Growth"
+            },
+            {
+              "code": "100356",
+              "name": "ICICI Prudential Aggressive Hybrid Fund - Growth"
+            }
+          ],
+          "level": 1015.8527200346946,
+          "nifty": 1000.8810084364698,
+          "previousReview": "2026-12"
         }
       ]
     },
-    "pendingNavs": {
-      "date": "2027-01-01",
-      "total": 74,
-      "pending": [
-        {
-          "code": "101762",
-          "name": "HDFC Flexi Cap Fund - Growth Plan",
-          "lastDate": null
-        },
-        {
-          "code": "152084",
-          "name": "HDFC Pharma and Healthcare Fund - Growth Option",
-          "lastDate": null
-        },
-        {
-          "code": "100522",
-          "name": "Franklin India Technology Fund-Growth",
-          "lastDate": null
-        },
-        {
-          "code": "152058",
-          "name": "HDFC Technology Fund - Growth Option",
-          "lastDate": null
-        },
-        {
-          "code": "101525",
-          "name": "HDFC Nifty 50 Index Fund - Growth Plan",
-          "lastDate": null
-        }
-      ]
-    },
-    "brief": "From 2026-12-30 to 2026-12-31, the MFD category-leader model moved +0.59%, versus +0.92% for the Nifty 50 fund basket, a difference of -0.34 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
+    "pendingNavs": null,
+    "brief": "From 2026-12-31 to 2027-01-01, the MFD category-leader model moved -0.00%, versus -0.14% for the Nifty 50 fund basket, a difference of 0.13 percentage points. This model mixes equity, hybrid, arbitrage and debt categories; the baskets have different risk exposures. Latest recorded interval may span multiple days.",
     "rules": "Top 3 eligible Regular Growth schemes per category by trailing 3-year NAV CAGR at the previous month-end. Equal weight across 17 categories, then equal weight within each category. Overseas, defunct, unclaimed and named closed-series schemes are excluded. Only schemes with paired positive NAVs are ranked; ties use AMFI code. Nifty comparison: all eligible plain Nifty 50 Regular Growth index funds, equally weighted. Reviews run monthly on the next successful scheduled GitHub refresh; implementation uses available NAVs after the ranking date. No real transactions. Category assignments use the provider’s current scheme master rather than historical point-in-time classifications. Unadjusted NAVs can be affected by mergers or unit splits; rankings are research signals, not recommendations. Fees are reflected in NAV; investor taxes, exit loads and transaction costs are excluded.",
     "source": "AMFI NAV history and scheme master via Tigzig; MFapi fallback for missing constituent NAVs, with matching-date and anchor checks",
     "navFallback": [],
@@ -1549,17 +1594,14 @@ window.MFD_PUBLIC_DATA = {
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2027-01-02T01:42:47.217Z",
+    "checkedAt": "2027-01-02T08:29:03.419Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
       "monthly": "ok",
-      "index": "partial"
+      "index": "ok"
     },
-    "warnings": [
-      "Monthly review: Waiting for an observation after month-end before implementing the review",
-      "Index awaiting 5 NAV(s) for 2027-01-01 after primary and MFapi checks; automatic catch-up checks remain scheduled."
-    ],
+    "warnings": [],
     "schedule": "07:10, 16:40 and 23:10 IST daily; additional NAV catch-up checks at 01:50, 09:50, 13:50 and 19:50 IST; additional hourly checks while NAVs or a review are pending (GitHub scheduling can be delayed)",
     "providerNotes": "Public provider access may be delayed, rate-limited or unavailable. Quote and NAV dates are shown independently."
   }
