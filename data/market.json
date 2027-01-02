@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2027-01-02T08:29:03.419Z",
+  "publishedAt": "2027-01-02T11:31:34.074Z",
   "appVersion": "1.15.0",
   "market": {
     "data": [
@@ -98,7 +98,7 @@
         "low": 17483.9
       }
     ],
-    "fetchedAt": "2027-01-02T08:29:03.419Z"
+    "fetchedAt": "2027-01-02T11:31:34.074Z"
   },
   "snapshots": {
     "weekly": {
@@ -108,7 +108,7 @@
       "summary": "Consumption had the highest average return (0.79%) and Infrastructure the lowest (-0.74%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-02T08:29:16.748Z",
+      "fetchedAt": "2027-01-02T11:31:49.415Z",
       "rows": [
         {
           "category": "Large cap",
@@ -122,12 +122,12 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 38,
-          "count": 37,
-          "coverage": 97.36842105263158,
-          "change": 0.1042512350718142,
-          "median": 0.18232435502758548,
-          "up": 21,
+          "eligible": 39,
+          "count": 38,
+          "coverage": 97.43589743589743,
+          "change": 0.10659225643630414,
+          "median": 0.18776720097500865,
+          "up": 22,
           "down": 16
         },
         {
@@ -289,7 +289,7 @@
       "summary": "Healthcare had the highest average return (5.33%) and Infrastructure the lowest (-3.92%) among 17 categories with at least 3 funds and 80% coverage. These are equal-weight fund-category averages, not market indices.",
       "source": "AMFI NAV history and scheme master via Tigzig",
       "sourceUrl": "https://www.tigzig.com/apis/mf-nav",
-      "fetchedAt": "2027-01-02T08:29:16.773Z",
+      "fetchedAt": "2027-01-02T11:31:49.443Z",
       "rows": [
         {
           "category": "Large cap",
@@ -303,13 +303,13 @@
         },
         {
           "category": "Large & mid cap",
-          "eligible": 38,
-          "count": 37,
-          "coverage": 97.36842105263158,
-          "change": -1.5172941630918095,
-          "median": -1.5559863789072925,
+          "eligible": 39,
+          "count": 38,
+          "coverage": 97.43589743589743,
+          "change": -1.486036140157763,
+          "median": -1.4373154396849885,
           "up": 4,
-          "down": 33
+          "down": 34
         },
         {
           "category": "Mid cap",
@@ -468,7 +468,7 @@
     "state": {
       "inception": "2026-11-18",
       "reviewMonth": "2027-01",
-      "checkedAt": "2027-01-02T08:29:23.010Z",
+      "checkedAt": "2027-01-02T11:31:49.468Z",
       "reviewWarning": "",
       "points": [
         {
@@ -1594,7 +1594,7 @@
     "automation": "Scheduled GitHub refresh; monthly reviews use previous month-end rankings and the next complete new NAV observation. Missed monthly selections are not backfilled."
   },
   "automation": {
-    "checkedAt": "2027-01-02T08:29:03.419Z",
+    "checkedAt": "2027-01-02T11:31:34.074Z",
     "status": {
       "market": "ok",
       "weekly": "ok",
